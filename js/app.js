@@ -32,6 +32,27 @@
     return i === -1 ? 99 : i;
   }
 
+  function fmtDate(value) {
+    if (!value) return "";
+    var d = new Date(value);
+    if (isNaN(d.getTime())) return "";
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" +
+      String(d.getDate()).padStart(2, "0") + " " + String(d.getHours()).padStart(2, "0") +
+      ":" + String(d.getMinutes()).padStart(2, "0");
+  }
+
+  function timeRange(item) {
+    if (item.kind === "upcoming") {
+      var s = fmtDate(item.start_at);
+      return s ? "🗓 " + s + " 起" : "";
+    }
+    if (!item.end_at) return "";
+    var e = fmtDate(item.end_at);
+    if (!e) return "";
+    var start = fmtDate(item.start_at);
+    return start ? "🗓 " + start + " ~ " + e : "🗓 截止 " + e;
+  }
+
   function timeLeft(endAt) {
     if (!endAt) return "";
     var end = new Date(endAt).getTime();
@@ -40,9 +61,19 @@
     if (diff <= 0) return "已结束";
     var days = Math.floor(diff / 86400000);
     var hours = Math.floor((diff % 86400000) / 3600000);
-    if (days > 0) return "剩余 " + days + " 天 " + hours + " 小时";
     var mins = Math.floor((diff % 3600000) / 60000);
-    return "剩余 " + hours + " 小时 " + mins + " 分";
+    var secs = Math.floor((diff % 60000) / 1000);
+    if (days > 0) return "剩余 " + days + " 天 " + hours + " 时 " + mins + " 分";
+    if (hours > 0) return "剩余 " + hours + " 时 " + mins + " 分 " + secs + " 秒";
+    return "剩余 " + mins + " 分 " + secs + " 秒";
+  }
+
+  function tickCountdowns() {
+    var nodes = document.querySelectorAll("[data-end]");
+    for (var i = 0; i < nodes.length; i++) {
+      var text = timeLeft(nodes[i].getAttribute("data-end"));
+      if (text) nodes[i].textContent = "⏳ " + text;
+    }
   }
 
   function escapeHtml(text) {
@@ -68,8 +99,20 @@
       ? '<span class="badge discount">-' + item.discount + "%</span>" : "";
     var oldPrice = item.original_price && item.original_price > item.price
       ? '<span class="price-old">' + money(item.original_price, item.currency) + "</span>" : "";
-    var left = item.kind === "free" ? timeLeft(item.end_at) : "";
-    var leftHtml = left ? '<div class="end-time">⏳ ' + escapeHtml(left) + "</div>" : "";
+    var genreHtml = (item.genres || []).slice(0, 4).map(function (g) {
+      return '<span class="genre">' + escapeHtml(g) + "</span>";
+    }).join("");
+    var desc = item.description || "";
+    if (desc.length > 110) desc = desc.slice(0, 110) + "…";
+    var descHtml = desc
+      ? '<p class="card-desc" title="' + escapeHtml(item.description || "") + '">' + escapeHtml(desc) + "</p>"
+      : "";
+    var range = timeRange(item);
+    var rangeHtml = range ? '<div class="time-range">' + escapeHtml(range) + "</div>" : "";
+    var showCountdown = (item.kind === "free" || item.kind === "upcoming") && item.end_at;
+    var leftHtml = showCountdown
+      ? '<div class="countdown" data-end="' + escapeHtml(item.end_at) + '">⏳ ' + escapeHtml(timeLeft(item.end_at)) + "</div>"
+      : "";
     var priceLabel = isFree ? "免费" : money(item.price, item.currency);
 
     return '<article class="card">' +
@@ -78,10 +121,11 @@
       "</div>" +
       '<div class="card-body">' +
         '<h3 class="card-title">' + escapeHtml(item.title) + "</h3>" +
-        '<div class="card-meta">' + platHtml + "</div>" +
+        '<div class="card-meta">' + platHtml + genreHtml + "</div>" +
+        descHtml +
         '<div class="price-row"><span class="price-now' + priceClass + '">' + priceLabel + "</span>" + oldPrice +
           (item.currency && !isFree ? '<span class="price-currency">' + escapeHtml(item.currency) + "</span>" : "") + "</div>" +
-        leftHtml +
+        rangeHtml + leftHtml +
         '<div class="card-foot"><span class="source" title="' + escapeHtml(item.source) + '">' + escapeHtml(item.source) + "</span>" +
         '<a class="go-btn" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">前往</a></div>' +
       "</div>" +
@@ -93,7 +137,10 @@
     var list = state.items.filter(function (item) {
       if (state.kind !== "all" && item.kind !== state.kind) return false;
       if (state.platform !== "all" && (item.platforms || []).indexOf(state.platform) === -1) return false;
-      if (q && item.title.toLowerCase().indexOf(q) === -1) return false;
+      if (q) {
+        var haystack = (item.title + " " + (item.description || "") + " " + (item.genres || []).join(" ")).toLowerCase();
+        if (haystack.indexOf(q) === -1) return false;
+      }
       return true;
     });
 
@@ -123,6 +170,7 @@
     $("empty").hidden = list.length > 0;
     $("load-more").hidden = list.length <= state.shown;
     $("result-count").innerHTML = "共找到 <strong>" + list.length + "</strong> 个优惠";
+    tickCountdowns();
   }
 
   function buildPlatforms() {
@@ -241,6 +289,7 @@
   }
 
   function init() {
+    setInterval(tickCountdowns, 1000);
     fetch("data/deals.json", { cache: "no-store" })
       .then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);

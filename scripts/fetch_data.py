@@ -48,6 +48,72 @@ CHEAPSHARK_STORES = {
 }
 
 
+# 游戏类型关键词映射：用于从简介/标题推断类型（中英文）
+GENRE_RULES = [
+    (("rpg", "role-play", "角色扮演", "日式角色", "jrpg"), "角色扮演"),
+    (("射击", "fps", "shooter", "枪战"), "射击"),
+    (("解谜", "puzzle", "谜题"), "解谜"),
+    (("策略", "strategy", "战术"), "策略"),
+    (("模拟", "simulation", "simulat", "经营", "建造"), "模拟经营"),
+    (("恐怖", "horror", "惊悚"), "恐怖"),
+    (("冒险", "adventure"), "冒险"),
+    (("动作", "action", "砍杀"), "动作"),
+    (("竞速", "racing", "赛车"), "竞速"),
+    (("沙盒", "sandbox", "开放世界"), "沙盒"),
+    (("格斗", "fighting", "fight"), "格斗"),
+    (("平台", "platformer", "跳跃"), "平台跳跃"),
+    (("生存", "survival"), "生存"),
+    (("休闲", "casual", "益智"), "休闲"),
+    (("独立", "indie"), "独立"),
+    (("多人", "multiplayer", "co-op", "联机"), "多人"),
+    (("卡丁", "kart"), "竞速"),
+    (("科幻", "sci-fi", "cyberpunk", "赛博朋克"), "科幻"),
+    (("回合", "turn-based"), "回合制"),
+    (("视觉小说", "visual novel"), "视觉小说"),
+]
+
+
+def infer_genres(text, extra=None):
+    """从不规范文本中推断游戏类型，最多返回 4 个中文标签。"""
+    result = []
+    source = (text or "").lower()
+    for keywords, label in GENRE_RULES:
+        if any(k in source for k in keywords):
+            if label not in result:
+                result.append(label)
+            if len(result) >= 4:
+                break
+    for label in extra or []:
+        mapped = label
+        low = str(label).lower()
+        for keywords, zh in GENRE_RULES:
+            if low in keywords or any(k == low for k in keywords):
+                mapped = zh
+                break
+        if mapped not in result:
+            result.append(mapped)
+        if len(result) >= 4:
+            break
+    return result[:4]
+
+
+def normalize_date(value):
+    """把各种日期格式规范成 ISO 8601；无效值返回 None。"""
+    if not value:
+        return None
+    text = str(value).strip()
+    if text.lower() in ("n/a", "na", "null", "none", "tbd", "-"):
+        return None
+    # 兼容 "2026-12-11 23:59:00" 这类无时区字符串，按 UTC 处理
+    try:
+        dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.isoformat()
+    except ValueError:
+        return None
+
+
 def fetch_json(url, retries=2):
     last = None
     for attempt in range(retries + 1):
@@ -109,6 +175,7 @@ def parse_epic(raw):
             "original_price": original,
             "source": "Epic 官方",
             "description": (item.get("description") or "")[:300],
+            "genres": infer_genres((item.get("description") or "") + " " + title),
         }
 
         placed = False
@@ -127,7 +194,7 @@ def parse_epic(raw):
                 if end_dt and end_dt < now:
                     continue
                 out.append({**base, "kind": "free", "price": 0.0, "discount": 100,
-                            "start_at": start, "end_at": end})
+                            "start_at": normalize_date(start), "end_at": normalize_date(end)})
                 placed = True
                 break
             if placed:
@@ -138,7 +205,7 @@ def parse_epic(raw):
                 for offer in group.get("promotionalOffers") or []:
                     start = offer.get("startDate")
                     out.append({**base, "kind": "upcoming", "price": 0.0, "discount": 100,
-                                "start_at": start, "end_at": offer.get("endDate")})
+                                "start_at": normalize_date(start), "end_at": normalize_date(offer.get("endDate"))})
                     placed = True
                     break
                 if placed:
@@ -180,6 +247,7 @@ def parse_steam(raw):
             "start_at": None,
             "source": "Steam 官方",
             "description": (item.get("body") or "")[:300],
+            "genres": infer_genres(item.get("name") or ""),
         })
     return out
 
@@ -229,10 +297,11 @@ def parse_gamerpower(raw):
             "original_price": worth,
             "discount": 100 if worth > 0 else None,
             "currency": "USD",
-            "end_at": item.get("end_date"),
-            "start_at": item.get("published_date"),
+            "end_at": normalize_date(item.get("end_date")),
+            "start_at": normalize_date(item.get("published_date")),
             "source": "GamerPower",
             "description": (item.get("description") or "")[:300],
+            "genres": infer_genres((item.get("description") or "") + " " + title),
         })
     return out
 
@@ -267,6 +336,7 @@ def parse_cheapshark(raw):
             "start_at": None,
             "source": "CheapShark",
             "description": "",
+            "genres": infer_genres(item.get("title") or ""),
         })
     return out
 
@@ -354,7 +424,9 @@ def parse_getcheapgames_deals(raw):
                 "end_at": None,
                 "start_at": None,
                 "source": f"getcheapgames · {offer['store']}",
-                "description": ", ".join((game.get("genres") or [])[:4]),
+                "description": "",
+                "genres": infer_genres(game.get("title") or "", game.get("genres") or []),
+                "genre_raw": (game.get("genres") or [])[:6],
             })
     return out
 
@@ -388,7 +460,9 @@ def parse_getcheapgames_giveaways(raw):
             "end_at": None,
             "start_at": None,
             "source": "getcheapgames",
-            "description": ", ".join((game.get("genres") or [])[:4]),
+            "description": "",
+            "genres": infer_genres(game.get("title") or "", game.get("genres") or []),
+            "genre_raw": (game.get("genres") or [])[:6],
         })
     return out
 
@@ -413,18 +487,59 @@ def collect():
             sources.append({"name": name, "status": "error", "count": 0, "error": str(exc)[:200]})
             print(f"[FAIL] {name}: {exc}", file=sys.stderr)
 
-    # 按标题 + 平台去重，保留信息更完整的一条
+    def richness(item):
+        return (
+            (1 if item.get("description") else 0)
+            + (1 if item.get("genres") else 0)
+            + (1 if item.get("end_at") else 0)
+            + (1 if item.get("image") else 0)
+        )
+
+    # 按标题 + 平台去重，保留信息更完整的一条（融合非空字段，不丢简介/时间）
+    def merge_keep_best(old, new):
+        best = old if richness(old) >= richness(new) else new
+        other = new if best is old else old
+        for field in ("description", "genres", "end_at", "start_at", "image", "original_price"):
+            if not best.get(field) and other.get(field):
+                best[field] = other[field]
+        return best
+
     seen, unique = {}, []
     for item in items:
         key = (re.sub(r"\W+", "", item["title"]).lower(), tuple(sorted(set(item["platforms"]))))
         if key in seen:
             old = seen[key]
-            if (item.get("end_at") or "") > (old.get("end_at") or "") or item.get("image") and not old.get("image"):
-                unique[unique.index(old)] = item
-                seen[key] = item
+            merged = merge_keep_best(old, item)
+            unique[unique.index(old)] = merged
+            seen[key] = merged
             continue
         seen[key] = item
         unique.append(item)
+
+    # 跨源补全：同名游戏用其他来源的简介与类型补齐空字段
+    by_title = {}
+    for item in unique:
+        norm = re.sub(r"\W+", "", item["title"]).lower()
+        if norm:
+            by_title.setdefault(norm, []).append(item)
+    for norm, group in by_title.items():
+        desc = next((i["description"] for i in group if i.get("description")), None)
+        genres = next((i["genres"] for i in group if i.get("genres")), None)
+        end_at = next((i["end_at"] for i in group if i.get("end_at")), None)
+        start_at = next((i["start_at"] for i in group if i.get("start_at")), None)
+        for item in group:
+            if not item.get("description") and desc:
+                item["description"] = desc
+            if not item.get("genres") and genres:
+                item["genres"] = genres
+            if not item.get("end_at") and end_at:
+                item["end_at"] = end_at
+            if not item.get("start_at") and start_at:
+                item["start_at"] = start_at
+            if not item.get("description"):
+                raw = item.get("genre_raw") or []
+                if raw:
+                    item["description"] = "类型：" + "、".join(raw)
 
     order = {"free": 0, "upcoming": 1, "f2p": 2, "deal": 3}
     unique.sort(key=lambda x: (order.get(x["kind"], 9), -(x.get("discount") or 0), x["title"]))

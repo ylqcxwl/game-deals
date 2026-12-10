@@ -143,9 +143,13 @@ button, select, input { font: inherit; }
 .badge.deal { background: linear-gradient(120deg, #ff5d7a, #e03150); }
 .badge.discount { background: rgba(8,12,26,.75); border: 1px solid rgba(255,255,255,.14); }
 .card-body { padding: 14px 15px 15px; display: flex; flex-direction: column; flex: 1; }
-.card-title { font-size: 14px; font-weight: 700; line-height: 1.45; margin: 0 0 10px; min-height: 40px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.card-meta { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 12px; }
+.card-title { font-size: 14px; font-weight: 700; line-height: 1.45; margin: 0 0 8px; min-height: 40px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card-meta { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
 .plat { padding: 3px 8px; border-radius: 5px; font-size: 10px; background: rgba(124,140,255,.14); color: #aab6ff; border: 1px solid rgba(124,140,255,.2); }
+.genre { padding: 3px 8px; border-radius: 5px; font-size: 10px; background: rgba(71,226,195,.11); color: #8be8d5; border: 1px solid rgba(71,226,195,.2); }
+.card-desc { font-size: 11px; line-height: 1.6; color: #9aa5c4; margin: 0 0 11px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 17px; }
+.time-range { font-size: 10px; color: #8b97bb; margin-top: 9px; line-height: 1.5; word-break: break-all; }
+.countdown { font-size: 11px; font-weight: 700; color: #ffb35c; margin-top: 5px; font-variant-numeric: tabular-nums; }
 .price-row { display: flex; align-items: baseline; gap: 8px; margin-top: auto; }
 .price-now { font-size: 20px; font-weight: 800; color: var(--accent-2); }
 .price-now.paid { color: #ffd166; }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:56:50.717381+00:00",
+  "updated_at": "2026-12-10T08:25:37.771492+00:00",
   "item_count": 368,
   "sources": [
     {
@@ -48,10 +48,15 @@
       "original_price": 4.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-10-26 11:04:23",
+      "end_at": null,
+      "start_at": "2026-10-26T11:04:23+00:00",
       "source": "GamerPower",
-      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!"
+      "description": "Download ANCIENT EVIL for free via IndieGala! Ancient Evil is a 2d tactical RPG with puzzle elements. Don´t miss it!",
+      "genres": [
+        "角色扮演",
+        "解谜",
+        "独立"
+      ]
     },
     {
       "id": "gp-3324",
@@ -67,10 +72,14 @@
       "original_price": 29.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-09-02 09:51:31",
+      "end_at": null,
+      "start_at": "2026-09-02T09:51:31+00:00",
       "source": "GamerPower",
-      "description": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots."
+      "description": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+      "genres": [
+        "动作",
+        "独立"
+      ]
     },
     {
       "id": "gp-3328",
@@ -86,10 +95,13 @@
       "original_price": 29.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-09-25 13:41:01",
+      "end_at": null,
+      "start_at": "2026-09-25T13:41:01+00:00",
       "source": "GamerPower",
-      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!"
+      "description": "Ever dreamed of being a plumber? Probably not... but now’s your chance! Grab Best Plumber for free on IndieGala and step into the boots of a young plumber!",
+      "genres": [
+        "独立"
+      ]
     },
     {
       "id": "gp-1302",
@@ -105,10 +117,13 @@
       "original_price": 14.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-11 23:59:00",
-      "start_at": "2026-12-09 13:10:38",
+      "end_at": "2026-12-11T23:59:00+00:00",
+      "start_at": "2026-12-09T13:10:38+00:00",
       "source": "GamerPower",
-      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action."
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "genres": [
+        "动作"
+      ]
     },
     {
       "id": "gp-2204",
@@ -124,10 +139,13 @@
       "original_price": 2.0,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2023-01-17 20:26:51",
+      "end_at": null,
+      "start_at": "2023-01-17T20:26:51+00:00",
       "source": "GamerPower",
-      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!"
+      "description": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
+      "genres": [
+        "视觉小说"
+      ]
     },
     {
       "id": "gp-3716",
@@ -143,10 +161,14 @@
       "original_price": 9.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-07-16 13:15:06",
+      "end_at": null,
+      "start_at": "2026-07-16T13:15:06+00:00",
       "source": "GamerPower",
-      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free."
+      "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.",
+      "genres": [
+        "角色扮演",
+        "动作"
+      ]
     },
     {
       "id": "gcg-giveaway-edge-of-memories-legacy-costume-pack",
@@ -165,7 +187,9 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames",
-      "description": ""
+      "description": "",
+      "genres": [],
+      "genre_raw": []
     },
     {
       "id": "gp-3446",
@@ -181,10 +205,13 @@
       "original_price": 24.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-01-01 08:53:18",
+      "end_at": null,
+      "start_at": "2026-01-01T08:53:18+00:00",
       "source": "GamerPower",
-      "description": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments."
+      "description": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
+      "genres": [
+        "多人"
+      ]
     },
     {
       "id": "gp-3870",
@@ -200,10 +227,11 @@
       "original_price": 2.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-10 23:59:00",
-      "start_at": "2026-12-03 11:10:27",
+      "end_at": "2026-12-10T23:59:00+00:00",
+      "start_at": "2026-12-03T11:10:27+00:00",
       "source": "GamerPower",
-      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions."
+      "description": "Hidden around the World (Mobile version) is free until December 10 on the Epic Games Store App for iPhone, iPad, and Android.\r\n\r\nNote: May not be available in all regions.",
+      "genres": []
     },
     {
       "id": "gp-3873",
@@ -219,10 +247,15 @@
       "original_price": 8.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-14 23:59:00",
-      "start_at": "2026-12-07 11:23:04",
+      "end_at": "2026-12-14T23:59:00+00:00",
+      "start_at": "2026-12-07T11:23:04+00:00",
       "source": "GamerPower",
-      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter."
+      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+      "genres": [
+        "射击",
+        "独立",
+        "科幻"
+      ]
     },
     {
       "id": "gp-3331",
@@ -238,10 +271,14 @@
       "original_price": 29.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-10-19 11:58:10",
+      "end_at": null,
+      "start_at": "2026-10-19T11:58:10+00:00",
       "source": "GamerPower",
-      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels."
+      "description": "Dive into a world of puzzles today! Download Last Room for free on IndieGala! Last Room is a 3d puzzle game with interactive environments, medieval mysteries and secret levels.",
+      "genres": [
+        "解谜",
+        "独立"
+      ]
     },
     {
       "id": "gp-3316",
@@ -257,10 +294,14 @@
       "original_price": 4.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-08-26 07:55:48",
+      "end_at": null,
+      "start_at": "2026-08-26T07:55:48+00:00",
       "source": "GamerPower",
-      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!"
+      "description": "Time to put your reflexes to the test! Download Leaper for free on IndieGala! Leaper is a 2d side-scrolling platformer with colorful pixel graphics and precise jumping mechanics. Check it out!",
+      "genres": [
+        "平台跳跃",
+        "独立"
+      ]
     },
     {
       "id": "gp-3346",
@@ -276,10 +317,14 @@
       "original_price": 4.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-10-30 13:33:46",
+      "end_at": null,
+      "start_at": "2026-10-30T13:33:46+00:00",
       "source": "GamerPower",
-      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies."
+      "description": "Score My Darkest Witch for free on IndieGala! My Darkest Witch is a 2d survival arena game with endless waves of enemies.",
+      "genres": [
+        "生存",
+        "独立"
+      ]
     },
     {
       "id": "gp-3334",
@@ -295,10 +340,15 @@
       "original_price": 0.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2026-11-27 08:53:52",
+      "end_at": null,
+      "start_at": "2026-11-27T08:53:52+00:00",
       "source": "GamerPower",
-      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles."
+      "description": "Mysterious House is free this week on Indiegala! Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles.",
+      "genres": [
+        "解谜",
+        "平台跳跃",
+        "独立"
+      ]
     },
     {
       "id": "gp-3877",
@@ -314,10 +364,11 @@
       "original_price": 4.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2027-01-09 23:59:00",
-      "start_at": "2026-12-09 20:59:19",
+      "end_at": "2027-01-09T23:59:00+00:00",
+      "start_at": "2026-12-09T20:59:19+00:00",
       "source": "GamerPower",
-      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game."
+      "description": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+      "genres": []
     },
     {
       "id": "gp-3861",
@@ -333,10 +384,13 @@
       "original_price": 6.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-31 23:59:00",
-      "start_at": "2026-11-27 18:10:28",
+      "end_at": "2026-12-31T23:59:00+00:00",
+      "start_at": "2026-11-27T18:10:28+00:00",
       "source": "GamerPower",
-      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention."
+      "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
+      "genres": [
+        "生存"
+      ]
     },
     {
       "id": "gp-3251",
@@ -352,28 +406,35 @@
       "original_price": 1.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "N/A",
-      "start_at": "2025-08-12 03:27:37",
+      "end_at": null,
+      "start_at": "2025-08-12T03:27:37+00:00",
       "source": "GamerPower",
-      "description": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?"
+      "description": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
+      "genres": [
+        "动作"
+      ]
     },
     {
+      "id": "gp-3869",
       "title": "Strange Antiquities",
       "platform": "Epic",
       "platforms": [
         "Epic"
       ],
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1h02j.png",
-      "url": "https://store.epicgames.com/zh-CN/p/e87a7fa33e704dedb97a9927f0750857",
-      "currency": "CNY",
-      "original_price": 56.0,
-      "source": "Epic 官方",
-      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
       "kind": "free",
+      "image": "https://www.gamerpower.com/offers/1/6b119210cd1c2.jpg",
+      "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
       "price": 0.0,
+      "original_price": 17.99,
       "discount": 100,
-      "start_at": "2026-12-03T16:00:00.000Z",
-      "end_at": "2026-12-10T16:00:00.000Z"
+      "currency": "USD",
+      "end_at": "2026-12-10T23:59:00+00:00",
+      "start_at": "2026-12-03T11:00:16+00:00",
+      "source": "GamerPower",
+      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
+      "genres": [
+        "模拟经营"
+      ]
     },
     {
       "id": "gp-3878",
@@ -389,10 +450,13 @@
       "original_price": 2.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-22 23:59:00",
-      "start_at": "2026-12-09 21:16:57",
+      "end_at": "2026-12-22T23:59:00+00:00",
+      "start_at": "2026-12-09T21:16:57+00:00",
       "source": "GamerPower",
-      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game."
+      "description": "Claim TTPK for free via Stove. TTPK is a 2d vertical pixel-art rhythm action game.",
+      "genres": [
+        "动作"
+      ]
     },
     {
       "id": "gp-3876",
@@ -408,10 +472,14 @@
       "original_price": 4.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2027-01-09 23:59:00",
-      "start_at": "2026-12-09 20:50:37",
+      "end_at": "2027-01-09T23:59:00+00:00",
+      "start_at": "2026-12-09T20:50:37+00:00",
       "source": "GamerPower",
-      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!"
+      "description": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+      "genres": [
+        "解谜",
+        "休闲"
+      ]
     },
     {
       "id": "gcg-giveaway-world-of-warships-starter-pack-ishizuchi",
@@ -430,7 +498,9 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames",
-      "description": ""
+      "description": "",
+      "genres": [],
+      "genre_raw": []
     },
     {
       "id": "gp-3874",
@@ -446,10 +516,14 @@
       "original_price": 8.99,
       "discount": 100,
       "currency": "USD",
-      "end_at": "2026-12-14 23:59:00",
-      "start_at": "2026-12-07 11:29:39",
+      "end_at": "2026-12-14T23:59:00+00:00",
+      "start_at": "2026-12-07T11:29:39+00:00",
       "source": "GamerPower",
-      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor."
+      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+      "genres": [
+        "射击",
+        "休闲"
+      ]
     },
     {
       "title": "Eternal Threads",
@@ -463,11 +537,14 @@
       "original_price": 62.0,
       "source": "Epic 官方",
       "description": "《无穷时线》是一款关于时间操纵、选择和结果的第一人称剧情驱动型单机解谜游戏。",
+      "genres": [
+        "解谜"
+      ],
       "kind": "upcoming",
       "price": 0.0,
       "discount": 100,
-      "start_at": "2026-12-10T16:00:00.000Z",
-      "end_at": "2027-01-07T16:00:00.000Z"
+      "start_at": "2026-12-10T16:00:00+00:00",
+      "end_at": "2027-01-07T16:00:00+00:00"
     },
     {
       "title": "《LISA: Definitive Edition》",
@@ -481,11 +558,14 @@
       "original_price": 108.0,
       "source": "Epic 官方",
       "description": "入手《LISA: Definitive Edition》，探索 Olathe，揭开背后隐藏的扭曲秘密。Definitive Edition 包括叙事驱动角色扮演原作《LISA: The Painful》及续作《LISA: The Joyful》。",
+      "genres": [
+        "角色扮演"
+      ],
       "kind": "upcoming",
       "price": 0.0,
       "discount": 100,
-      "start_at": "2026-12-10T16:00:00.000Z",
-      "end_at": "2027-01-07T16:00:00.000Z"
+      "start_at": "2026-12-10T16:00:00+00:00",
+      "end_at": "2027-01-07T16:00:00+00:00"
     },
     {
       "title": "《幽灵行者 2》",
@@ -499,11 +579,15 @@
       "original_price": 169.0,
       "source": "Epic 官方",
       "description": "《幽灵行者 2》是第一人称视角硬核砍杀游戏的续作，故事背景设定在后世界末日的赛博朋克世界。游戏延续了《幽灵行者》粉丝喜爱的所有内容，包括精彩绝伦的 BOSS 战、全新的可互动式剧情主线、刺激的摩托车关卡、重新优化的技能以及更多生化忍者的打斗场面。  ",
+      "genres": [
+        "动作",
+        "科幻"
+      ],
       "kind": "upcoming",
       "price": 0.0,
       "discount": 100,
-      "start_at": "2026-12-10T17:00:00.000Z",
-      "end_at": "2027-01-07T23:59:00.000Z"
+      "start_at": "2026-12-10T17:00:00+00:00",
+      "end_at": "2027-01-07T23:59:00+00:00"
     },
     {
       "title": "纪念碑谷（Monument Valley）",
@@ -517,11 +601,14 @@
       "original_price": 33.0,
       "source": "Epic 官方",
       "description": "踏上宽恕之旅，穿越几乎不可能破解的环境和幻想谜题。操纵纪念碑、创建不断发展的道路，探索全新超现实且神秘的世界，体验这款冥想且平静的解谜游戏。",
+      "genres": [
+        "解谜"
+      ],
       "kind": "upcoming",
       "price": 0.0,
       "discount": 100,
-      "start_at": "2026-12-10T16:00:00.000Z",
-      "end_at": "2027-01-07T16:00:00.000Z"
+      "start_at": "2026-12-10T16:00:00+00:00",
+      "end_at": "2027-01-07T16:00:00+00:00"
     },
     {
       "id": "gcg-back-4-blood-Steam",
@@ -540,7 +627,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-doom-eternal-PC",
@@ -559,7 +652,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-fallout-76-PC",
@@ -578,7 +677,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-lords-of-the-fallen-Steam",
@@ -597,7 +702,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-xcom-enemy-unknown-Steam",
@@ -616,7 +731,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-asgard-s-fall-viking-survivors-Steam",
@@ -635,7 +756,21 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Casual, Indie"
+      "description": "类型：Action、Adventure、Casual、Indie、RPG、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-battlefield-2042-PC",
@@ -654,7 +789,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, Casual"
+      "description": "类型：Action、Adventure、Casual",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
     },
     {
       "id": "gcg-battlefield-2042-Xbox",
@@ -673,7 +818,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, Casual"
+      "description": "类型：Action、Adventure、Casual",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
     },
     {
       "id": "gcg-battlefield-v-Xbox",
@@ -692,7 +847,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-disco-elysium-the-final-cut-Steam",
@@ -711,7 +872,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-fallout-76-Xbox",
@@ -730,7 +897,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "cs-159375-21",
@@ -749,7 +922,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-171524-21",
@@ -768,7 +942,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-167643-21",
@@ -787,7 +962,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-far-cry-5-Xbox",
@@ -806,7 +982,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-ghostrunner-Steam",
@@ -825,7 +1009,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "cs-277602-15",
@@ -844,7 +1034,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-killing-floor-Steam",
@@ -863,7 +1054,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · HRK Game",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-2033-redux-Xbox",
@@ -882,7 +1079,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-exodus-Xbox",
@@ -901,7 +1104,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-middle-earth-shadow-of-war-Steam",
@@ -920,7 +1129,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-middle-earth-shadow-of-war-Xbox",
@@ -939,7 +1158,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-mortal-kombat-11-Steam",
@@ -958,7 +1187,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-postal-2-Steam",
@@ -977,7 +1212,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "cs-150176-21",
@@ -996,7 +1241,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-153168-21",
@@ -1015,7 +1261,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-197886-21",
@@ -1034,7 +1281,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-185150-21",
@@ -1053,7 +1301,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-244891-1",
@@ -1072,7 +1321,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-254342-1",
@@ -1091,7 +1341,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-161113-7",
@@ -1110,7 +1361,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-334315-25",
@@ -1129,7 +1381,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-305076-1",
@@ -1148,7 +1401,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-332805-1",
@@ -1167,7 +1421,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-battlefield-4-Xbox",
@@ -1186,7 +1441,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-borderlands-3-Steam",
@@ -1205,7 +1466,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "cs-305079-1",
@@ -1224,7 +1493,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-317812-25",
@@ -1243,7 +1513,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-307080-25",
@@ -1262,7 +1533,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-232307-7",
@@ -1281,7 +1553,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-223523-25",
@@ -1300,7 +1573,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "科幻"
+      ]
     },
     {
       "id": "cs-305062-1",
@@ -1319,7 +1595,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-dirt-rally-Steam",
@@ -1338,7 +1615,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Racing, Simulation, Sports"
+      "description": "类型：Racing、Simulation、Sports",
+      "genres": [
+        "竞速",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "cs-305077-1",
@@ -1357,7 +1644,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-305063-1",
@@ -1376,7 +1664,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "格斗"
+      ]
     },
     {
       "id": "cs-305078-1",
@@ -1395,7 +1686,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-272638-25",
@@ -1414,7 +1706,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-hogwarts-legacy-Steam",
@@ -1433,7 +1726,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "cs-218281-1",
@@ -1452,7 +1755,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "模拟经营"
+      ]
     },
     {
       "id": "cs-341169-1",
@@ -1471,7 +1777,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-322734-1",
@@ -1490,7 +1797,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "生存"
+      ]
     },
     {
       "id": "cs-305061-1",
@@ -1509,7 +1819,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-310163-1",
@@ -1528,7 +1839,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "模拟经营"
+      ]
     },
     {
       "id": "cs-334123-1",
@@ -1547,7 +1861,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-177855-1",
@@ -1566,7 +1881,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-152598-1",
@@ -1585,7 +1901,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-155293-1",
@@ -1604,7 +1921,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-305060-1",
@@ -1623,7 +1941,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-226113-1",
@@ -1642,7 +1961,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-205784-1",
@@ -1661,7 +1981,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-316758-25",
@@ -1680,7 +2001,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-sid-meier-s-civilization-v-Steam",
@@ -1699,7 +2021,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "cs-158638-1",
@@ -1718,7 +2046,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-335247-1",
@@ -1737,7 +2066,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-157801-1",
@@ -1756,7 +2086,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-241421-25",
@@ -1775,7 +2106,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-287469-7",
@@ -1794,7 +2126,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-219766-25",
@@ -1813,7 +2146,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-322735-1",
@@ -1832,7 +2166,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "动作"
+      ]
     },
     {
       "id": "cs-303693-1",
@@ -1851,7 +2188,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-315523-7",
@@ -1870,7 +2208,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-334305-1",
@@ -1889,7 +2228,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-293059-1",
@@ -1908,7 +2248,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-331168-1",
@@ -1927,7 +2268,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-the-witcher-2-assassins-of-kings-enhanced-edition-GOG",
@@ -1946,7 +2288,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "cs-257268-25",
@@ -1965,7 +2313,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-this-war-of-mine-Steam",
@@ -1984,7 +2333,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Adventure, Indie, Simulation"
+      "description": "类型：Adventure、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "cs-339447-1",
@@ -2003,7 +2362,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-332803-1",
@@ -2022,7 +2382,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-warhammer-vermintide-2-Steam",
@@ -2041,7 +2402,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Indie, RPG"
+      "description": "类型：Action、Indie、RPG",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "cs-305075-1",
@@ -2060,7 +2431,8 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "cs-279712-25",
@@ -2079,7 +2451,10 @@
       "end_at": null,
       "start_at": null,
       "source": "CheapShark",
-      "description": ""
+      "description": "",
+      "genres": [
+        "模拟经营"
+      ]
     },
     {
       "id": "gcg-thehunter-call-of-the-wild-Steam",
@@ -2098,7 +2473,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Adventure, Simulation, Sports"
+      "description": "类型：Adventure、Simulation、Sports",
+      "genres": [
+        "冒险",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-bioshock-infinite-Steam",
@@ -2117,7 +2502,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-don-t-starve-together-Steam",
@@ -2136,7 +2527,21 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-frostpunk-Steam",
@@ -2155,7 +2560,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-human-fall-flat-Steam",
@@ -2174,7 +2587,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Adventure, Casual, Indie, Simulation"
+      "description": "类型：Adventure、Casual、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-killing-floor-2-Steam",
@@ -2193,7 +2618,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-kingdom-come-deliverance-Steam",
@@ -2212,7 +2643,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-kingdom-come-deliverance-PC",
@@ -2231,7 +2672,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-mordhau-Steam",
@@ -2250,7 +2701,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "Action, Indie"
+      "description": "类型：Action、Indie",
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-metro-exodus-Steam",
@@ -2269,7 +2728,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-need-for-speed-heat-Xbox",
@@ -2288,7 +2753,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Racing, Sports"
+      "description": "类型：Action、Adventure、Racing、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-rise-of-the-tomb-raider-Steam",
@@ -2307,7 +2784,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-sniper-elite-4-Steam",
@@ -2326,7 +2811,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-watch-dogs-2-PC",
@@ -2345,7 +2838,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-batman-arkham-asylum-game-of-the-year-edition-Steam",
@@ -2364,7 +2865,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-call-of-juarez-gunslinger-PC",
@@ -2380,10 +2889,16 @@
       "original_price": 12.49,
       "discount": 93,
       "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
+      "end_at": "2026-12-11T23:59:00+00:00",
+      "start_at": "2026-12-09T13:10:38+00:00",
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-chivalry-medieval-warfare-Steam",
@@ -2402,7 +2917,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Indie"
+      "description": "类型：Action、Indie",
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-doom-eternal-Steam",
@@ -2421,7 +2944,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-europa-universalis-iv-Steam",
@@ -2440,7 +2969,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-green-hell-Steam",
@@ -2459,7 +2996,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie, Simulation"
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-metro-2033-redux-Steam",
@@ -2478,7 +3027,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-mortal-kombat-11-PC",
@@ -2497,7 +3052,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-mortal-kombat-11-Xbox",
@@ -2516,7 +3077,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-resident-evil-2-Steam",
@@ -2535,7 +3102,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-sid-meiers-civilization-vi-Steam",
@@ -2554,7 +3127,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-darkest-dungeon-Steam",
@@ -2573,7 +3152,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Indie, RPG, Strategy"
+      "description": "类型：Indie、RPG、Strategy",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-dying-light-Steam",
@@ -2592,7 +3181,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-dying-light-PC",
@@ -2611,7 +3210,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-dying-light-2-stay-human-reloaded-edition-Steam",
@@ -2630,7 +3239,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-for-honor-Xbox",
@@ -2649,7 +3268,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-hogwarts-legacy-Xbox",
@@ -2668,7 +3293,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-human-fall-flat-PC",
@@ -2687,7 +3322,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Adventure, Casual, Indie, Simulation"
+      "description": "类型：Adventure、Casual、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-kingdom-come-deliverance-Xbox",
@@ -2706,7 +3353,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-metro-last-light-redux-Steam",
@@ -2725,7 +3382,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-last-light-redux-PC",
@@ -2744,7 +3407,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-star-wars-jedi-fallen-order-Xbox",
@@ -2763,7 +3432,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-assassin-s-creed-origins-PC",
@@ -2782,7 +3459,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-battlefield-1-Xbox",
@@ -2801,7 +3488,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Massively Multiplayer"
+      "description": "类型：Action、Massively Multiplayer",
+      "genres": [
+        "动作",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Massively Multiplayer"
+      ]
     },
     {
       "id": "gcg-borderlands-2-Steam",
@@ -2820,7 +3515,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-borderlands-3-Xbox",
@@ -2839,7 +3542,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-dark-souls-remastered-Xbox",
@@ -2858,7 +3569,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-detroit-become-human-Steam",
@@ -2877,7 +3594,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dying-light-2-stay-human-reloaded-edition-Xbox",
@@ -2896,7 +3621,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-for-honor-PC",
@@ -2915,7 +3650,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-killing-floor-2-Xbox",
@@ -2934,7 +3675,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-last-light-redux-Xbox",
@@ -2953,7 +3700,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-slime-rancher-Steam",
@@ -2972,7 +3725,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure, Indie, Simulation"
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-batman-arkham-knight-Steam",
@@ -2991,7 +3756,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-celeste-Steam",
@@ -3010,7 +3783,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "steam-129576",
@@ -3029,7 +3812,8 @@
       "end_at": "2026-12-17T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "steam-1150220",
@@ -3048,7 +3832,8 @@
       "end_at": "2026-12-17T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-metro-2033-redux-GOG",
@@ -3067,7 +3852,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-exodus-GOG",
@@ -3086,7 +3877,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-exodus-PC",
@@ -3105,7 +3902,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-metro-last-light-redux-GOG",
@@ -3124,7 +3927,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-nba-2k22-Switch",
@@ -3143,7 +3952,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-palworld-Xbox",
@@ -3162,7 +3979,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-resident-evil-4-PC",
@@ -3181,7 +4010,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-star-wars-jedi-fallen-order-PC",
@@ -3200,7 +4037,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-disco-elysium-the-final-cut-Xbox",
@@ -3219,7 +4064,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-fallout-76-Steam",
@@ -3238,7 +4089,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-sniper-elite-4-Xbox",
@@ -3257,7 +4114,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Instant Gaming",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-watch-dogs-2-Xbox",
@@ -3276,7 +4141,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-back-4-blood-Xbox",
@@ -3295,7 +4168,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-detroit-become-human-PC",
@@ -3314,7 +4193,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-far-cry-5-PC",
@@ -3333,7 +4220,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-resident-evil-2-Xbox",
@@ -3352,7 +4247,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-warhammer-40-000-darktide-Steam",
@@ -3371,7 +4272,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-thehunter-call-of-the-wild-Xbox",
@@ -3390,7 +4301,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Adventure, Simulation, Sports"
+      "description": "类型：Adventure、Simulation、Sports",
+      "genres": [
+        "冒险",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-assetto-corsa-Steam",
@@ -3409,7 +4330,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Indie, Racing, Simulation, Sports"
+      "description": "类型：Indie、Racing、Simulation、Sports",
+      "genres": [
+        "独立",
+        "竞速",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Indie",
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-battlefield-v-PC",
@@ -3428,7 +4361,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-titanfall-2-Xbox",
@@ -3447,7 +4386,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-total-war-warhammer-iii-Steam",
@@ -3466,7 +4411,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Strategy"
+      "description": "类型：Action、Strategy",
+      "genres": [
+        "动作",
+        "策略"
+      ],
+      "genre_raw": [
+        "Action",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-assassin-s-creed-origins-Xbox",
@@ -3485,7 +4438,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-assetto-corsa-Xbox",
@@ -3504,7 +4467,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Indie, Racing, Simulation, Sports"
+      "description": "类型：Indie、Racing、Simulation、Sports",
+      "genres": [
+        "独立",
+        "竞速",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Indie",
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-postal-2-GOG",
@@ -3523,7 +4498,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-battlefield-4-PC",
@@ -3542,7 +4527,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-doom-eternal-Xbox",
@@ -3561,7 +4552,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-darkest-dungeon-GOG",
@@ -3580,7 +4577,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Indie, RPG, Strategy"
+      "description": "类型：Indie、RPG、Strategy",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-dragon-s-dogma-2-Steam",
@@ -3599,7 +4606,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-frostpunk-GOG",
@@ -3618,7 +4633,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-kingdom-come-deliverance-GOG",
@@ -3637,7 +4660,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-the-witcher-2-assassins-of-kings-enhanced-edition-Steam",
@@ -3656,7 +4689,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-this-war-of-mine-GOG",
@@ -3675,7 +4714,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Adventure, Indie, Simulation"
+      "description": "类型：Adventure、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-ghostrunner-Xbox",
@@ -3694,7 +4743,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-nba-2k22-Xbox",
@@ -3713,7 +4768,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-resident-evil-4-Steam",
@@ -3732,7 +4795,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-titanfall-2-PC",
@@ -3751,7 +4822,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-undertale-Steam",
@@ -3770,7 +4847,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Indie, RPG"
+      "description": "类型：Indie、RPG",
+      "genres": [
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-batman-arkham-knight-Xbox",
@@ -3789,7 +4874,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-bloons-td-6-Steam",
@@ -3808,7 +4901,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-it-takes-two-Xbox",
@@ -3827,7 +4926,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-lords-of-the-fallen-Xbox",
@@ -3846,7 +4953,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-lords-of-the-fallen-PC",
@@ -3865,7 +4982,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-sid-meiers-civilization-vi-Xbox",
@@ -3884,7 +5011,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-street-fighter-6-Steam",
@@ -3903,7 +5036,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "格斗",
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-terraria-Steam",
@@ -3922,7 +5064,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-borderlands-3-Epic",
@@ -3941,7 +5095,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-Steam",
@@ -3960,7 +5122,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-mount-blade-ii-bannerlord-Steam",
@@ -3979,7 +5149,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Indie, RPG, Simulation"
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-silent-hill-2-Steam",
@@ -3998,7 +5181,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-starsand-island-Steam",
@@ -4017,7 +5208,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Casual, Indie, RPG, Simulation"
+      "description": "类型：Casual、Indie、RPG、Simulation",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-Steam",
@@ -4036,7 +5239,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-Xbox",
@@ -4055,7 +5264,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-ghostrunner-PC",
@@ -4074,7 +5289,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-hunt-showdown-1896-Steam",
@@ -4093,7 +5314,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-mordhau-Xbox",
@@ -4112,7 +5339,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Indie"
+      "description": "类型：Action、Indie",
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-need-for-speed-heat-PC",
@@ -4131,7 +5366,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure, Racing, Sports"
+      "description": "类型：Action、Adventure、Racing、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-stellaris-Steam",
@@ -4150,7 +5397,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-warhammer-40-000-space-marine-2-Steam",
@@ -4169,7 +5424,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-barotrauma-PC",
@@ -4188,7 +5453,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Indie, Simulation, Strategy"
+      "description": "类型：Action、Indie、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-call-of-juarez-gunslinger-GOG",
@@ -4204,10 +5481,16 @@
       "original_price": 12.49,
       "discount": 80,
       "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
+      "end_at": "2026-12-11T23:59:00+00:00",
+      "start_at": "2026-12-09T13:10:38+00:00",
       "source": "getcheapgames · GOG",
-      "description": "Action"
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-cyberpunk-2077-Steam",
@@ -4226,7 +5509,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "科幻",
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-Xbox",
@@ -4245,7 +5537,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-europa-universalis-iv-GOG",
@@ -4264,7 +5564,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-red-dead-redemption-2-PC",
@@ -4283,7 +5591,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Open World"
+      "description": "类型：Action、Open World",
+      "genres": [
+        "动作",
+        "Open World"
+      ],
+      "genre_raw": [
+        "Action",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-red-dead-redemption-2-Xbox",
@@ -4302,7 +5618,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Open World"
+      "description": "类型：Action、Open World",
+      "genres": [
+        "动作",
+        "Open World"
+      ],
+      "genre_raw": [
+        "Action",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-silent-hill-f-Steam",
@@ -4321,7 +5645,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-green-hell-Xbox",
@@ -4340,7 +5672,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie, Simulation"
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-killing-floor-2-Epic",
@@ -4359,7 +5703,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-ready-or-not-Steam",
@@ -4378,7 +5728,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-slime-rancher-Xbox",
@@ -4397,7 +5757,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie, Simulation"
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-the-outlast-trials-Xbox",
@@ -4416,7 +5788,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-warhammer-40-000-space-marine-2-Xbox",
@@ -4435,7 +5817,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-darkest-dungeon-Xbox",
@@ -4454,7 +5846,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Indie, RPG, Strategy"
+      "description": "类型：Indie、RPG、Strategy",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-probably-stolen-cyberpunk-shopkeeper-sim-PC",
@@ -4473,7 +5875,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Indie, RPG, Simulation, Strategy"
+      "description": "类型：Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "科幻",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-resident-evil-4-Xbox",
@@ -4492,7 +5906,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-sniper-elite-4-Switch",
@@ -4511,7 +5933,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-street-fighter-6-Xbox",
@@ -4530,7 +5960,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "格斗",
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-cyberpunk-2077-Xbox",
@@ -4549,7 +5988,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "科幻",
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-hearts-of-iron-iv-Steam",
@@ -4568,7 +6016,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-mount-blade-ii-bannerlord-PC",
@@ -4587,7 +6043,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Indie, RPG, Simulation"
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-age-of-empires-ii-definitive-edition-Xbox",
@@ -4606,7 +6075,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-dune-awakening-Steam",
@@ -4625,7 +6100,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Massively Multiplayer, RPG"
+      "description": "类型：Action、Adventure、Massively Multiplayer、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "Massively Multiplayer",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-GOG",
@@ -4644,7 +6131,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-celeste-Switch",
@@ -4663,7 +6156,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-disco-elysium-the-final-cut-GOG",
@@ -4682,7 +6185,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "RPG"
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
     },
     {
       "id": "gcg-mortal-kombat-11-Switch",
@@ -4701,7 +6210,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · YuPlay",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-resident-evil-4-Switch",
@@ -4720,7 +6235,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-silent-hill-2-Xbox",
@@ -4739,7 +6262,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-silent-hill-f-Xbox",
@@ -4758,7 +6289,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-slime-rancher-GOG",
@@ -4777,7 +6316,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure, Indie, Simulation"
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-stellaris-Xbox",
@@ -4796,7 +6347,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "steam-1092790",
@@ -4815,7 +6374,8 @@
       "end_at": "2026-12-17T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-dead-by-daylight-Steam",
@@ -4834,7 +6394,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-hunt-showdown-1896-Xbox",
@@ -4853,7 +6419,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-barotrauma-Steam",
@@ -4872,7 +6444,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Indie, Simulation, Strategy"
+      "description": "类型：Action、Indie、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-battlefield-6-Xbox",
@@ -4891,7 +6475,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-it-takes-two-PC",
@@ -4910,7 +6500,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-the-outlast-trials-Steam",
@@ -4929,7 +6527,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-the-witcher-3-wild-hunt-GOG",
@@ -4948,7 +6556,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-bioshock-infinite-Xbox",
@@ -4967,7 +6583,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-27-Xbox",
@@ -4986,7 +6608,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-dayz-Steam",
@@ -5005,7 +6635,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "Action, Adventure, Massively Multiplayer"
+      "description": "类型：Action、Adventure、Massively Multiplayer",
+      "genres": [
+        "动作",
+        "冒险",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer"
+      ]
     },
     {
       "id": "gcg-terraria-Xbox",
@@ -5024,7 +6664,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Instant Gaming",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "steam-1091500",
@@ -5034,7 +6686,7 @@
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/138b5c77ad796619e77eb228bfcb949d1cf6e67a/capsule_616x353_alt_assets_9_schinese.jpg?t=1794474878",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/35f6cb011ffac4df86e325596f0c2a4294dd1633/capsule_616x353_schinese.jpg?t=1794474878",
       "url": "https://store.steampowered.com/app/1091500/",
       "price": 89.4,
       "original_price": 298.0,
@@ -5043,7 +6695,10 @@
       "end_at": "2026-12-11T01:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": [
+        "科幻"
+      ]
     },
     {
       "id": "gcg-grand-theft-auto-v-enhanced-PC",
@@ -5062,7 +6717,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "Action, Adventure, Racing"
+      "description": "类型：Action、Adventure、Racing",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing"
+      ]
     },
     {
       "id": "gcg-the-witcher-3-wild-hunt-Xbox",
@@ -5081,7 +6746,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-probably-stolen-cyberpunk-shopkeeper-sim-Steam",
@@ -5100,7 +6773,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Indie, RPG, Simulation, Strategy"
+      "description": "类型：Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "科幻",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-celeste-Xbox",
@@ -5119,7 +6804,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-dark-souls-iii-Steam",
@@ -5138,7 +6833,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-ghostrunner-GOG",
@@ -5157,7 +6858,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-battlefield-1-PC",
@@ -5176,7 +6883,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "Action, Massively Multiplayer"
+      "description": "类型：Action、Massively Multiplayer",
+      "genres": [
+        "动作",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Massively Multiplayer"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-27-Steam",
@@ -5195,7 +6910,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-cyberpunk-2077-GOG",
@@ -5214,7 +6937,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "科幻",
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-dark-souls-remastered-Steam",
@@ -5233,7 +6965,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-dying-light-Xbox",
@@ -5252,7 +6990,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-battlefield-6-PC",
@@ -5271,7 +7019,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-bloons-td-6-Epic",
@@ -5290,7 +7044,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-stellaris-GOG",
@@ -5309,7 +7069,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-dayz-Xbox",
@@ -5328,7 +7096,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure, Massively Multiplayer"
+      "description": "类型：Action、Adventure、Massively Multiplayer",
+      "genres": [
+        "动作",
+        "冒险",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer"
+      ]
     },
     {
       "id": "gcg-dark-souls-iii-PC",
@@ -5347,7 +7125,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-dune-awakening-PC",
@@ -5366,7 +7150,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, Massively Multiplayer, RPG"
+      "description": "类型：Action、Adventure、Massively Multiplayer、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "Massively Multiplayer",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-palworld-Steam",
@@ -5385,7 +7181,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-the-witcher-3-wild-hunt-Steam",
@@ -5404,7 +7212,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-dark-souls-remastered-PC",
@@ -5423,7 +7239,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-batman-arkham-knight-GOG",
@@ -5442,7 +7264,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dragon-s-dogma-2-Xbox",
@@ -5461,7 +7291,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · HRK Game",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-star-wars-galactic-racer-Steam",
@@ -5480,7 +7318,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Racing, Simulation"
+      "description": "类型：Action、Adventure、Racing、Simulation、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-nba-2k22-Steam",
@@ -5499,7 +7350,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Gamivo",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-assassin-s-creed-origins-Steam",
@@ -5518,7 +7377,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-dark-souls-iii-Xbox",
@@ -5537,7 +7406,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · HRK Game",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-doom-eternal-GOG",
@@ -5556,7 +7431,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-dead-by-daylight-Xbox",
@@ -5575,7 +7456,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-far-cry-5-Steam",
@@ -5594,7 +7481,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-grand-theft-auto-v-enhanced-Steam",
@@ -5613,7 +7508,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action, Adventure, Racing"
+      "description": "类型：Action、Adventure、Racing",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing"
+      ]
     },
     {
       "id": "steam-3240220",
@@ -5632,7 +7537,8 @@
       "end_at": "2026-12-17T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "steam-367520",
@@ -5651,7 +7557,8 @@
       "end_at": "2026-12-14T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-sid-meiers-civilization-vi-Switch",
@@ -5670,7 +7577,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-PlayStation",
@@ -5689,7 +7602,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Instant Gaming",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-PC",
@@ -5708,7 +7629,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-palworld-PC",
@@ -5727,7 +7656,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "steam-3764200",
@@ -5746,7 +7687,8 @@
       "end_at": "2026-12-17T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-dune-awakening-Xbox",
@@ -5765,7 +7707,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Massively Multiplayer, RPG"
+      "description": "类型：Action、Adventure、Massively Multiplayer、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "Massively Multiplayer",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-human-fall-flat-Xbox",
@@ -5784,7 +7738,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Adventure, Casual, Indie, Simulation"
+      "description": "类型：Adventure、Casual、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-metro-exodus-Epic",
@@ -5803,7 +7769,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-7-days-to-die-Steam",
@@ -5822,7 +7794,21 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-27-PC",
@@ -5841,7 +7827,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "steam-108600",
@@ -5860,7 +7854,13 @@
       "end_at": "2026-12-14T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟经营",
+        "Early Access"
+      ]
     },
     {
       "id": "gcg-star-wars-galactic-racer-Xbox",
@@ -5879,7 +7879,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Racing, Simulation"
+      "description": "类型：Action、Adventure、Racing、Simulation、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-bloons-td-6-Xbox",
@@ -5898,7 +7911,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-mount-blade-ii-bannerlord-GOG",
@@ -5917,7 +7936,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Indie, RPG, Simulation"
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-middle-earth-shadow-of-war-GOG",
@@ -5936,7 +7968,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-street-fighter-6-Switch",
@@ -5955,7 +7997,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "格斗",
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-terraria-GOG",
@@ -5974,7 +8025,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-age-of-empires-ii-definitive-edition-Steam",
@@ -5993,7 +8056,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-battlefield-6-Steam",
@@ -6012,7 +8081,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-red-dead-redemption-2-Steam",
@@ -6031,7 +8106,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GGPick",
-      "description": "Action, Open World"
+      "description": "类型：Action、Open World",
+      "genres": [
+        "动作",
+        "Open World"
+      ],
+      "genre_raw": [
+        "Action",
+        "Open World"
+      ]
     },
     {
       "id": "steam-1030300",
@@ -6050,7 +8133,8 @@
       "end_at": "2026-12-14T18:00:00+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-it-takes-two-Switch",
@@ -6069,7 +8153,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-ready-or-not-Xbox",
@@ -6088,7 +8180,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie"
+      "description": "类型：Action、Adventure、Indie",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "gcg-total-war-warhammer-iii-Xbox",
@@ -6107,7 +8209,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Strategy"
+      "description": "类型：Action、Strategy",
+      "genres": [
+        "动作",
+        "策略"
+      ],
+      "genre_raw": [
+        "Action",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-battlefield-2042-Steam",
@@ -6126,7 +8236,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure, Casual"
+      "description": "类型：Action、Adventure、Casual",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
     },
     {
       "id": "gcg-don-t-starve-together-Xbox",
@@ -6145,7 +8265,21 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Instant Gaming",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-frostpunk-Switch",
@@ -6164,7 +8298,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-star-wars-jedi-fallen-order-Steam",
@@ -6183,7 +8325,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-mount-blade-ii-bannerlord-Xbox",
@@ -6202,7 +8352,20 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Indie, RPG, Simulation"
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-sid-meiers-civilization-vi-Epic",
@@ -6221,7 +8384,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "Strategy"
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-battlefield-v-Steam",
@@ -6240,7 +8409,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-it-takes-two-Steam",
@@ -6259,7 +8434,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-borderlands-2-Xbox",
@@ -6278,7 +8461,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, RPG"
+      "description": "类型：Action、RPG",
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-Switch",
@@ -6297,7 +8488,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-27-Switch",
@@ -6316,7 +8515,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-27-PlayStation",
@@ -6335,7 +8542,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Simulation, Sports"
+      "description": "类型：Simulation、Sports",
+      "genres": [
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-hogwarts-legacy-Switch",
@@ -6354,7 +8569,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "steam-3797790",
@@ -6373,7 +8598,8 @@
       "end_at": "2026-12-23T18:00:53+00:00",
       "start_at": null,
       "source": "Steam 官方",
-      "description": ""
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-back-4-blood-PlayStation",
@@ -6392,7 +8618,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-starsand-island-Xbox",
@@ -6411,7 +8643,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Casual, Indie, RPG, Simulation"
+      "description": "类型：Casual、Indie、RPG、Simulation",
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-warhammer-40-000-darktide-Xbox",
@@ -6430,7 +8674,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, RPG"
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-warhammer-vermintide-2-Xbox",
@@ -6449,7 +8703,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Indie, RPG"
+      "description": "类型：Action、Indie、RPG",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-darkest-dungeon-Switch",
@@ -6468,7 +8732,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Indie, RPG, Strategy"
+      "description": "类型：Indie、RPG、Strategy",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-7-days-to-die-Xbox",
@@ -6487,7 +8761,21 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-batman-arkham-asylum-game-of-the-year-edition-GOG",
@@ -6506,7 +8794,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-battlefield-1-Steam",
@@ -6525,7 +8821,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action, Massively Multiplayer"
+      "description": "类型：Action、Massively Multiplayer",
+      "genres": [
+        "动作",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Massively Multiplayer"
+      ]
     },
     {
       "id": "gcg-battlefield-4-Steam",
@@ -6544,7 +8848,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-battlefield-6-Epic",
@@ -6563,7 +8873,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-call-of-juarez-gunslinger-Switch",
@@ -6579,10 +8895,16 @@
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
+      "end_at": "2026-12-11T23:59:00+00:00",
+      "start_at": "2026-12-09T13:10:38+00:00",
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action"
+      "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-cyberpunk-2077-Epic",
@@ -6601,7 +8923,16 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "RPG, Open World"
+      "description": "类型：RPG、Open World",
+      "genres": [
+        "科幻",
+        "角色扮演",
+        "Open World"
+      ],
+      "genre_raw": [
+        "RPG",
+        "Open World"
+      ]
     },
     {
       "id": "gcg-dark-souls-remastered-Switch",
@@ -6620,7 +8951,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-dead-space-Steam",
@@ -6639,7 +8976,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dead-space-PC",
@@ -6658,7 +9003,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dead-space-Xbox",
@@ -6677,7 +9030,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dead-space-GOG",
@@ -6696,7 +9057,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-dead-by-daylight-Epic",
@@ -6715,7 +9084,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-dead-by-daylight-Switch",
@@ -6734,7 +9109,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-ea-sports-fc-26-Epic",
@@ -6753,7 +9134,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "Sports, Simulation"
+      "description": "类型：Sports、Simulation",
+      "genres": [
+        "Sports",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Sports",
+        "Simulation"
+      ]
     },
     {
       "id": "gcg-for-honor-Steam",
@@ -6772,7 +9161,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-frostpunk-Xbox",
@@ -6791,7 +9186,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Key4Games",
-      "description": "Simulation, Strategy"
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-grand-theft-auto-v-enhanced-Epic",
@@ -6810,7 +9213,17 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Epic Games Store",
-      "description": "Action, Adventure, Racing"
+      "description": "类型：Action、Adventure、Racing",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing"
+      ]
     },
     {
       "id": "gcg-metro-2033-redux-Switch",
@@ -6829,7 +9242,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-need-for-speed-heat-Steam",
@@ -6848,7 +9267,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action, Adventure, Racing, Sports"
+      "description": "类型：Action、Adventure、Racing、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Sports"
+      ]
     },
     {
       "id": "gcg-project-zomboid-GOG",
@@ -6864,10 +9295,22 @@
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
-      "end_at": null,
+      "end_at": "2026-12-14T18:00:00+00:00",
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Indie, RPG, Simulation, Early Access"
+      "description": "类型：Indie、RPG、Simulation、Early Access",
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟经营",
+        "Early Access"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Early Access"
+      ]
     },
     {
       "id": "gcg-silent-hill-2-GOG",
@@ -6886,7 +9329,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-silent-hill-f-GOG",
@@ -6905,7 +9356,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     },
     {
       "id": "gcg-terraria-Switch",
@@ -6924,7 +9383,19 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Action, Adventure, Indie, RPG"
+      "description": "类型：Action、Adventure、Indie、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-titanfall-2-Steam",
@@ -6943,7 +9414,13 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Steam",
-      "description": "Action"
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
     },
     {
       "id": "gcg-undertale-GOG",
@@ -6962,7 +9439,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "Indie, RPG"
+      "description": "类型：Indie、RPG",
+      "genres": [
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-undertale-Switch",
@@ -6981,7 +9466,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "Indie, RPG"
+      "description": "类型：Indie、RPG",
+      "genres": [
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-undertale-Xbox",
@@ -7000,7 +9493,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "Indie, RPG"
+      "description": "类型：Indie、RPG",
+      "genres": [
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Indie",
+        "RPG"
+      ]
     },
     {
       "id": "gcg-watch-dogs-2-Steam",
@@ -7019,7 +9520,15 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · G2A",
-      "description": "Action, Adventure"
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
     }
   ]
 }

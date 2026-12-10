@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="聚合 Steam、Epic、Xbox、PlayStation、Switch 等平台的游戏限免与折扣信息，数据来自各平台官方接口。">
+  <meta name="keywords" content="游戏限免,游戏折扣,Steam,Epic,Xbox,PlayStation,免费游戏">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1020">
+  <title>游戏限免 · 折扣雷达</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16l-1.6 11.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8L4 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/><path d="M9 12h6"/></svg>
+        </span>
+        <span class="brand-text"><strong>游戏限免 · 折扣雷达</strong><small>Game Deal Radar</small></span>
+      </a>
+      <nav class="header-links">
+        <a href="https://github.com/ylqcxwl/game-deals" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://ylqcxwl.github.io/" target="_blank" rel="noopener noreferrer">主页</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LIVE DATA · 每日自动更新</p>
+        <h1>各大平台游戏<br><span class="grad">限免与折扣</span>，一页看全。</h1>
+        <p class="lede">聚合 Steam、Epic、Xbox、PlayStation、Switch 等平台公开数据。真实来源，实时抓取，领取前请以商店页面为准。</p>
+      </div>
+      <div class="stats" id="stats" aria-label="数据概览">
+        <div class="stat"><span class="stat-num" id="stat-free">—</span><span class="stat-label">限时免费</span></div>
+        <div class="stat"><span class="stat-num" id="stat-deal">—</span><span class="stat-label">折扣游戏</span></div>
+        <div class="stat"><span class="stat-num" id="stat-platform">—</span><span class="stat-label">覆盖平台</span></div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="筛选与搜索">
+      <div class="tabs" id="kind-tabs" role="tablist" aria-label="按类型筛选">
+        <button type="button" class="tab is-active" data-kind="all" role="tab" aria-selected="true">全部</button>
+        <button type="button" class="tab" data-kind="free" role="tab" aria-selected="false">限免领取</button>
+        <button type="button" class="tab" data-kind="upcoming" role="tab" aria-selected="false">即将免费</button>
+        <button type="button" class="tab" data-kind="f2p" role="tab" aria-selected="false">免费游玩</button>
+        <button type="button" class="tab" data-kind="deal" role="tab" aria-selected="false">折扣</button>
+      </div>
+      <div class="tool-row">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="search" placeholder="搜索游戏名称…" autocomplete="off" aria-label="搜索游戏名称">
+        </label>
+        <label class="select-box">
+          <span>平台</span>
+          <select id="platform-select" aria-label="按平台筛选"><option value="all">全部平台</option></select>
+        </label>
+        <label class="select-box">
+          <span>排序</span>
+          <select id="sort-select" aria-label="排序方式">
+            <option value="default">推荐</option>
+            <option value="discount">折扣力度</option>
+            <option value="price">价格从低到高</option>
+            <option value="ending">即将结束</option>
+            <option value="title">名称</option>
+          </select>
+        </label>
+      </div>
+      <div class="platform-chips" id="platform-chips" aria-label="平台快捷筛选"></div>
+    </section>
+
+    <section class="result-head">
+      <p class="result-count" id="result-count" role="status" aria-live="polite">加载中…</p>
+      <p class="update-time" id="update-time"></p>
+    </section>
+
+    <section class="grid" id="grid" aria-label="游戏列表"></section>
+    <div class="empty" id="empty" hidden>
+      <p>没有找到匹配的游戏。</p>
+      <button type="button" id="reset-btn">清除筛选</button>
+    </div>
+    <div class="load-more-wrap">
+      <button type="button" class="load-more" id="load-more" hidden>加载更多</button>
+    </div>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">数据来源</h2>
+      <div class="source-list" id="source-list"></div>
+      <p class="disclaimer">数据由 GitHub Actions 定时抓取公开接口生成，仅供参考；价格、库存与领取资格以各商店页面为准。Epic 与 Steam 价格为中国区人民币，其他平台为接口返回的原始币种（多为美元/欧元）。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>游戏限免 · 折扣雷达 · 由 <a href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer">ylqcxwl</a> 维护</p>
+    </div>
+  </footer>
+</body>
+</html>

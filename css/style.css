@@ -191,5 +191,6 @@ button, select, input { font: inherit; }
   .card-title { font-size: 12px; min-height: 34px; }
   .price-now { font-size: 17px; }
   .tool-row { flex-direction: column; }
+  .search-box { flex: 0 0 auto; min-height: 44px; }
   .select-box { justify-content: space-between; }
 }

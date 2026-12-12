@@ -488,8 +488,10 @@
     }
 
     $("source-list").innerHTML = (data.sources || []).map(function (s) {
-      return '<span class="source-pill"><span class="dot' + (s.status === "ok" ? "" : " error") + '"></span>' +
-        escapeHtml(s.name) + " <small>" + s.count + " 条" + (s.status === "ok" ? "" : " · 暂不可用") + "</small></span>";
+      var ok = s.status === "ok" || s.status === "cached";
+      var note = s.status === "cached" ? " · 沿用缓存" : s.status === "ok" ? "" : " · 暂不可用";
+      return '<span class="source-pill"><span class="dot' + (ok ? "" : " error") + '"></span>' +
+        escapeHtml(s.name) + " <small>" + s.count + " 条" + note + "</small></span>";
     }).join("");
   }
 
@@ -503,6 +505,13 @@
       .then(function (data) {
         state.items = data.items || [];
         if (!state.items.length) throw new Error("数据为空");
+        // 兜底：任何数据源漏掉 id 时，用标题+平台生成稳定键
+        state.items.forEach(function (item, idx) {
+          if (!item.id) {
+            item.id = "auto-" + (item.title + "|" + (item.platforms || []).join(","))
+              .toLowerCase().replace(/[^a-z0-9\u4e00-\u9fa5]+/g, "-").slice(0, 60) + "-" + idx;
+          }
+        });
         loadClaims();
         buildPlatforms();
         showStats(data);

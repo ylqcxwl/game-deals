@@ -166,6 +166,7 @@ def parse_epic(raw):
         url = f"https://store.epicgames.com/zh-CN/p/{slug}" if slug else "https://store.epicgames.com/zh-CN/free-games"
         image = best_image(item)
         base = {
+            "id": f"epic-{item.get('id') or slug or title}",
             "title": title,
             "platform": "Epic",
             "platforms": ["Epic"],
@@ -469,6 +470,14 @@ def parse_getcheapgames_giveaways(raw):
 
 def collect():
     sources, items = [], []
+    # 读取上一轮结果：某数据源临时失败时沿用其旧条目，避免整站数据出现缺口
+    prev = []
+    if os.path.exists(OUTPUT):
+        try:
+            with open(OUTPUT, encoding="utf-8") as fh:
+                prev = json.load(fh).get("items", [])
+        except (ValueError, OSError):
+            prev = []
     jobs = [
         ("Epic 官方", EPIC_URL, parse_epic),
         ("Steam 官方", STEAM_URL, parse_steam),
@@ -484,8 +493,15 @@ def collect():
             sources.append({"name": name, "status": "ok", "count": len(parsed)})
             print(f"[OK] {name}: {len(parsed)}")
         except Exception as exc:  # noqa: BLE001
-            sources.append({"name": name, "status": "error", "count": 0, "error": str(exc)[:200]})
-            print(f"[FAIL] {name}: {exc}", file=sys.stderr)
+            cached = [p for p in prev
+                      if p.get("source") == name or (p.get("source") or "").startswith(name + " ")]
+            if cached:
+                items.extend(cached)
+                sources.append({"name": name, "status": "cached", "count": len(cached), "error": str(exc)[:120]})
+                print(f"[CACHED] {name}: 沿用 {len(cached)} 条旧数据", file=sys.stderr)
+            else:
+                sources.append({"name": name, "status": "error", "count": 0, "error": str(exc)[:200]})
+                print(f"[FAIL] {name}: {exc}", file=sys.stderr)
 
     def richness(item):
         return (

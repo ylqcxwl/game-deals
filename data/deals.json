@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:58:47.088532+00:00",
+  "updated_at": "2026-12-12T04:11:40.655590+00:00",
   "item_count": 440,
   "sources": [
     {
@@ -583,6 +583,7 @@
       "genres": []
     },
     {
+      "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
       "title": "Mystery Game 2 - Holiday Sale 2026",
       "platform": "Epic",
       "platforms": [
@@ -2075,6 +2076,26 @@
       ]
     },
     {
+      "id": "cs-317812-25",
+      "title": "Bunny Hopper",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4015730/b36846494f18e5161443aad3f46216c33db77d76/capsule_231x87.jpg?t=1793969939",
+      "url": "https://www.cheapshark.com/redirect?dealID=a0WDbC1F9CDrHiu13gdJcn22iLQ%2BfQoFY1kqkogkMWE%3D",
+      "price": 0.84,
+      "original_price": 16.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "cs-232307-7",
       "title": "Cris Tales Original Soundtrack",
       "platform": "GOG",
@@ -2155,26 +2176,6 @@
       "url": "https://www.cheapshark.com/redirect?dealID=EJtUkpW16%2BdAZ5W2Fhj%2BgZ4YztaZIj%2BseC7%2BwOwxKlE%3D",
       "price": 0.74,
       "original_price": 14.99,
-      "discount": 95,
-      "currency": "USD",
-      "end_at": null,
-      "start_at": null,
-      "source": "CheapShark",
-      "description": "",
-      "genres": []
-    },
-    {
-      "id": "cs-177855-1",
-      "title": "Neon",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1505460/capsule_231x87.jpg?t=1696704767",
-      "url": "https://www.cheapshark.com/redirect?dealID=ztxpvFi%2F83s0H1Iz5msOghDRty2M6jNxc0d6VxszWl8%3D",
-      "price": 0.84,
-      "original_price": 16.99,
       "discount": 95,
       "currency": "USD",
       "end_at": null,

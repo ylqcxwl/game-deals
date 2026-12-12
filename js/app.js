@@ -20,6 +20,200 @@
 
   var $ = function (id) { return document.getElementById(id); };
 
+  // 领取状态持久化（思路借鉴 free-games-claimer 的 jsonDb：按游戏 id 记录状态与时间）
+  var CLAIM_KEY = "game-deal-radar-claims-v1";
+  var claims = {};
+
+  function loadClaims() {
+    try {
+      claims = JSON.parse(localStorage.getItem(CLAIM_KEY) || "{}") || {};
+    } catch (e) {
+      claims = {};
+    }
+  }
+
+  function saveClaims() {
+    try { localStorage.setItem(CLAIM_KEY, JSON.stringify(claims)); } catch (e) { /* 隐私模式下忽略 */ }
+  }
+
+  function claimable() {
+    return state.items.filter(function (item) {
+      return item.kind === "free" && item.url;
+    });
+  }
+
+  function claimStatus(item) {
+    if (item.end_at && new Date(item.end_at).getTime() <= Date.now()) return "expired";
+    return (claims[item.id] && claims[item.id].status) || "pending";
+  }
+
+  function markClaimed(id, title) {
+    claims[id] = { title: title, status: "done", time: new Date().toISOString() };
+    saveClaims();
+  }
+
+  function pendingItems() {
+    return claimable().filter(function (item) { return claimStatus(item) === "pending"; });
+  }
+
+  function openClaimLink(url) {
+    // 不用 noopener 特性，否则返回值恒为 null，无法检测弹窗拦截
+    var win = window.open(url, "_blank");
+    if (win) {
+      try { win.opener = null; } catch (e) { /* 跨域忽略 */ }
+      return true;
+    }
+    return false;
+  }
+
+  function openAll() {
+    var list = pendingItems();
+    if (!list.length) {
+      notifyClaim("没有待领取的游戏了，清单已清空 ✓");
+      renderDrawer();
+      return;
+    }
+    var opened = 0, blocked = 0;
+    list.forEach(function (item) {
+      if (openClaimLink(item.url)) {
+        opened++;
+        markClaimed(item.id, item.title);
+      } else {
+        blocked++;
+      }
+    });
+    var msg = "已打开 " + opened + " 个领取页，并标记为已领取";
+    if (blocked) msg += "；" + blocked + " 个被浏览器拦截，请允许本站弹出窗口或在清单里逐个点击";
+    updateClaimBar();
+    renderDrawer();
+    render();
+    notifyClaim(msg);
+  }
+
+  var flashTimer;
+  function notifyClaim(text) {
+    $("drawer-tip").textContent = text;
+    $("claim-summary").textContent = text;
+    clearTimeout(flashTimer);
+    flashTimer = setTimeout(updateClaimBar, 4000);
+  }
+
+  function updateClaimBar() {
+    var all = claimable();
+    var pending = pendingItems().length;
+    var done = all.filter(function (i) { return claimStatus(i) === "done"; }).length;
+    $("claim-summary").textContent = "当前 " + all.length + " 款可领取 · 待领 " + pending + " 款 · 已领 " + done + " 款";
+    $("claim-all").disabled = pending === 0;
+    $("drawer-claim-all").disabled = pending === 0;
+    $("drawer-sub").textContent = "共 " + all.length + " 款 · 待领 " + pending + " · 已领 " + done;
+  }
+
+  function drawerItemHtml(item) {
+    var status = claimStatus(item);
+    var image = item.image
+      ? '<img src="' + escapeHtml(item.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer">'
+      : "";
+    var platform = (item.platforms || [item.platform])[0] || "";
+    var left = item.end_at ? timeLeft(item.end_at) : "";
+    var tag = status === "done" ? '<span class="claim-tag done">✓ 已领取</span>'
+      : status === "expired" ? '<span class="claim-tag expired">已结束</span>'
+      : '<span class="claim-tag pending">待领取</span>';
+    var action = status === "pending"
+      ? '<a class="claim-open" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer" data-claim-open="' + escapeHtml(item.id) + '">领取 ↗</a>' +
+        '<button type="button" class="claim-mark" data-claim-mark="' + escapeHtml(item.id) + '">标记已领</button>'
+      : '<button type="button" class="claim-mark" data-claim-undo="' + escapeHtml(item.id) + '">撤销</button>';
+    return '<div class="drawer-item' + (status === "done" ? " is-done" : "") + '">' +
+      '<div class="drawer-thumb">' + image + '</div>' +
+      '<div class="drawer-info">' +
+        '<div class="drawer-title">' + escapeHtml(item.title) + '</div>' +
+        '<div class="drawer-meta"><span>' + escapeHtml(platform) + '</span>' + tag +
+          (left ? '<span>⏳ ' + escapeHtml(left) + '</span>' : '') + '</div>' +
+        '<div class="drawer-actions">' + action + '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function renderDrawer() {
+    var list = claimable().slice().sort(function (a, b) {
+      var sa = claimStatus(a) === "pending" ? 0 : claimStatus(a) === "done" ? 1 : 2;
+      var sb = claimStatus(b) === "pending" ? 0 : claimStatus(b) === "done" ? 1 : 2;
+      return sa - sb || platformPriority(a.platform) - platformPriority(b.platform);
+    });
+    $("drawer-list").innerHTML = list.length
+      ? list.map(drawerItemHtml).join("")
+      : '<p class="drawer-empty">当前没有可领取的限免游戏。</p>';
+    updateClaimBar();
+  }
+
+  function openDrawer() {
+    $("claim-mask").hidden = false;
+    $("claim-drawer").hidden = false;
+    document.body.style.overflow = "hidden";
+    renderDrawer();
+  }
+
+  function closeDrawer() {
+    $("claim-mask").hidden = true;
+    $("claim-drawer").hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  function bindClaimEvents() {
+    $("claim-all").addEventListener("click", openAll);
+    $("drawer-claim-all").addEventListener("click", openAll);
+    $("claim-open-panel").addEventListener("click", openDrawer);
+    $("drawer-close").addEventListener("click", closeDrawer);
+    $("claim-mask").addEventListener("click", closeDrawer);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !$("claim-drawer").hidden) closeDrawer();
+    });
+
+    $("drawer-copy").addEventListener("click", function () {
+      var urls = pendingItems().map(function (i) { return i.title + " — " + i.url; }).join("\n");
+      if (!urls) { notifyClaim("没有待领取的链接可复制"); return; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(urls).then(function () { notifyClaim("已复制 " + pendingItems().length + " 条领取链接"); },
+          function () { notifyClaim("复制失败，请在清单里逐个点击"); });
+      } else {
+        notifyClaim("浏览器不支持剪贴板，请在清单里逐个点击");
+      }
+    });
+
+    $("drawer-reset").addEventListener("click", function () {
+      claims = {};
+      saveClaims();
+      notifyClaim("已重置全部领取标记");
+      renderDrawer();
+      render();
+    });
+
+    $("drawer-list").addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-claim-mark], [data-claim-undo], [data-claim-open]");
+      if (!btn) return;
+      var id = btn.dataset.claimMark || btn.dataset.claimUndo || btn.dataset.claimOpen;
+      var item = claimable().filter(function (i) { return i.id === id; })[0];
+      if (!item) return;
+      if (btn.dataset.claimUndo) {
+        delete claims[id];
+        saveClaims();
+        renderDrawer();
+        render();
+      } else {
+        markClaimed(id, item.title);
+        renderDrawer();
+        render();
+      }
+    });
+
+    // 卡片上的「领取」按钮：打开官方页面并自动标记
+    $("grid").addEventListener("click", function (e) {
+      var a = e.target.closest("[data-card-claim]");
+      if (!a) return;
+      var item = claimable().filter(function (i) { return i.id === a.dataset.cardClaim; })[0];
+      if (item) { markClaimed(item.id, item.title); updateClaimBar(); }
+    });
+  }
+
   function money(value, currency) {
     if (value === null || value === undefined || value === "") return "—";
     var symbol = currency === "CNY" ? "¥" : currency === "USD" ? "$" : currency === "EUR" ? "€" : "";
@@ -114,8 +308,19 @@
       ? '<div class="countdown" data-end="' + escapeHtml(item.end_at) + '">⏳ ' + escapeHtml(timeLeft(item.end_at)) + "</div>"
       : "";
     var priceLabel = isFree ? "免费" : money(item.price, item.currency);
+    var isClaimable = item.kind === "free" && item.url;
+    var claimStatusNow = isClaimable ? claimStatus(item) : "";
+    var claimBtn;
+    if (claimStatusNow === "expired") {
+      claimBtn = '<span class="go-btn is-disabled">已结束</span>';
+    } else if (isClaimable) {
+      claimBtn = '<a class="go-btn claim-card-btn" data-card-claim="' + escapeHtml(item.id) + '" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">' +
+          (claimStatusNow === "done" ? "✓ 已领取" : "🎁 领取") + '</a>';
+    } else {
+      claimBtn = '<a class="go-btn" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">前往</a>';
+    }
 
-    return '<article class="card">' +
+    return '<article class="card' + (claimStatusNow === "done" ? " is-claimed" : "") + '">' +
       '<div class="card-cover' + (image ? "" : " no-image") + '">' + image +
         '<div class="badges"><span class="badge ' + badgeClass + '">' + (KIND_LABEL[item.kind] || "优惠") + "</span>" + discountHtml + "</div>" +
       "</div>" +
@@ -127,7 +332,7 @@
           (item.currency && !isFree ? '<span class="price-currency">' + escapeHtml(item.currency) + "</span>" : "") + "</div>" +
         rangeHtml + leftHtml +
         '<div class="card-foot"><span class="source" title="' + escapeHtml(item.source) + '">' + escapeHtml(item.source) + "</span>" +
-        '<a class="go-btn" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">前往</a></div>' +
+        claimBtn + '</div>' +
       "</div>" +
       "</article>";
   }
@@ -298,9 +503,12 @@
       .then(function (data) {
         state.items = data.items || [];
         if (!state.items.length) throw new Error("数据为空");
+        loadClaims();
         buildPlatforms();
         showStats(data);
         bindEvents();
+        bindClaimEvents();
+        updateClaimBar();
         applyFilters();
       })
       .catch(function (err) {

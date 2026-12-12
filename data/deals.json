@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T22:35:10.635239+00:00",
-  "item_count": 385,
+  "updated_at": "2026-12-12T03:58:47.088532+00:00",
+  "item_count": 440,
   "sources": [
     {
       "name": "Epic 官方",
@@ -19,9 +19,8 @@
     },
     {
       "name": "CheapShark",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP Error 400: Bad Request"
+      "status": "ok",
+      "count": 60
     },
     {
       "name": "getcheapgames 折扣",
@@ -653,6 +652,28 @@
       ]
     },
     {
+      "id": "cs-318483-25",
+      "title": "Dying Light: The Beast - Action Hero Essentials",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://cdn1.epicgames.com/spt-assets/de233d312aff40918d6969f476912143/dying-light-the-beast-1fbao.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=6hFDR4Hd44%2F4EA%2FfcS8JY4Y7p0FXzngu126sKjVHrwE%3D",
+      "price": 0.0,
+      "original_price": 9.99,
+      "discount": 100,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "动作"
+      ]
+    },
+    {
       "id": "gcg-doom-eternal-PC",
       "title": "DOOM Eternal",
       "platform": "PC",
@@ -898,6 +919,126 @@
       ]
     },
     {
+      "id": "cs-159375-21",
+      "title": "1775: Rebellion",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/422610/capsule_231x87.jpg?t=1787369695",
+      "url": "https://www.cheapshark.com/redirect?dealID=Mv5bUBdVbELz9bvtQoJDX%2F2scke6aQFCMzsoQCEUNWs%3D",
+      "price": 1.09,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-171524-21",
+      "title": "Age of Fear 3: The Legend",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431700/capsule_231x87.jpg?t=1730542191",
+      "url": "https://www.cheapshark.com/redirect?dealID=BF%2FFS8Tu2r9U8Fm5nxjqPUc5lPmB7u%2BhdoVa%2Fy0k6ts%3D",
+      "price": 1.09,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-167643-21",
+      "title": "Club Manager 2017",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://sttc.gamersgate.com/images/product/club-manager-2017/cover-180-132eab.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=%2FfVK%2BLWLR1uuJhbqNEr%2F24h%2FLzYxhJmcJKRfEgC32lw%3D",
+      "price": 1.09,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-282430-15",
+      "title": "Crown Wars: The Black Prince",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1658920/capsule_231x87.jpg?t=1778173233",
+      "url": "https://www.cheapshark.com/redirect?dealID=IonZojacXLX1sLNwPIdp9kRQGa2S0HQUgwDMkiMRA%2Bo%3D",
+      "price": 1.59,
+      "original_price": 39.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-282429-15",
+      "title": "Crown Wars: The Black Prince - Sacred Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://sttc.gamersgate.com/images/product/crown-wars-the-black-prince-sacred-edition/cover-180-9251bf.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=Z7hShAkUrkMPawNoXK%2FImdFtWUTMAuXuWGbgYDeju7A%3D",
+      "price": 1.99,
+      "original_price": 49.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-147281-15",
+      "title": "Daedalic - Gigantic Bundle",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/76471/capsule_231x87.jpg?t=1481563053",
+      "url": "https://www.cheapshark.com/redirect?dealID=2ml%2BjfDwjYASzKoPShRASejoIaFeIFBJ1Q2QJQAPv7U%3D",
+      "price": 2.79,
+      "original_price": 69.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-far-cry-5-Xbox",
       "title": "Far Cry 5",
       "platform": "Xbox",
@@ -950,6 +1091,126 @@
       ]
     },
     {
+      "id": "cs-253884-15",
+      "title": "Great Houses of Calderia",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1812910/bd6763340dffed49728cf7a1a867b408e748dd35/capsule_231x87.jpg?t=1793952901",
+      "url": "https://www.cheapshark.com/redirect?dealID=tB%2FU3yz79BP6yEd3R1DWOSpU0%2BnsXUdHj7qvoKGq%2FmU%3D",
+      "price": 0.99,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-277602-15",
+      "title": "Heads Up! Phones Down Edition!",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2533370/capsule_231x87.jpg?t=1699552797",
+      "url": "https://www.cheapshark.com/redirect?dealID=2EBZFMKJmX5oxhV0IW8SuCOpGbCOQLBpaHRPlE%2FIpG8%3D",
+      "price": 1.79,
+      "original_price": 39.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-219387-3",
+      "title": "Helheim Hassle",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1095120/capsule_231x87.jpg?t=1728990639",
+      "url": "https://www.cheapshark.com/redirect?dealID=0m7Twn%2FuRs9CGFeEhxQMQ%2BzRvKhTy17bNpXnmy4sT9g%3D",
+      "price": 0.88,
+      "original_price": 19.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-219387-15",
+      "title": "Helheim Hassle",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1095120/capsule_231x87.jpg?t=1728990639",
+      "url": "https://www.cheapshark.com/redirect?dealID=4fPrDk9qDVxXQXzcoW8HgXfHgREGdnZxz%2F4TJhOQ8a4%3D",
+      "price": 0.89,
+      "original_price": 19.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-165124-3",
+      "title": "Husk",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553960/capsule_231x87.jpg?t=1688840413",
+      "url": "https://www.cheapshark.com/redirect?dealID=nZnHixP4mteOHhXHvuhMxC0U1n2ky%2F3ohwOZRxKH4ek%3D",
+      "price": 0.83,
+      "original_price": 19.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-168985-3",
+      "title": "Inner Chains",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/537430/capsule_231x87.jpg?t=1664180310",
+      "url": "https://www.cheapshark.com/redirect?dealID=vx%2FbcnfWYdyL4gwo1ObnWbG9fyjNoJ09ZFhYkhK07jg%3D",
+      "price": 0.83,
+      "original_price": 19.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-killing-floor-Steam",
       "title": "Killing Floor",
       "platform": "Steam",
@@ -973,6 +1234,26 @@
       "genre_raw": [
         "Action"
       ]
+    },
+    {
+      "id": "cs-184424-3",
+      "title": "LEGO The Incredibles",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/818320/capsule_231x87.jpg?t=1780600400",
+      "url": "https://www.cheapshark.com/redirect?dealID=OZ%2BQa%2F7hVPgalEV88tbjDjjLdik%2F%2B3wC9JwP%2BqCV77k%3D",
+      "price": 1.66,
+      "original_price": 39.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-metro-2033-redux-Xbox",
@@ -1137,6 +1418,582 @@
       ]
     },
     {
+      "id": "cs-150176-21",
+      "title": "Paws: Pitter Patter Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://images.gog-statics.com/676a646aacdbbb862d2c15f225ea4390c02a4691c9027572a5d7389f84e84df2_product_tile_117h.webp",
+      "url": "https://www.cheapshark.com/redirect?dealID=kREYY3U9v64BdyGR49%2B15OYU79epiUo3QvQO%2BZJiAYw%3D",
+      "price": 1.09,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-153168-21",
+      "title": "Planar Conquest",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/449300/capsule_231x87.jpg?t=1782168871",
+      "url": "https://www.cheapshark.com/redirect?dealID=DGRC36Prmy02TX3i6RpTTyvVz1PMS1CJAGS2GwjbcYc%3D",
+      "price": 1.09,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-233546-3",
+      "title": "RiMS Racing",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1346010/capsule_231x87.jpg?t=1759396011",
+      "url": "https://www.cheapshark.com/redirect?dealID=cV7xaObQa8NR%2FpOTzkuOafFYxNtPVfM21wKLCpQBPR0%3D",
+      "price": 0.73,
+      "original_price": 19.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233546-15",
+      "title": "RiMS Racing",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1346010/capsule_231x87.jpg?t=1759396011",
+      "url": "https://www.cheapshark.com/redirect?dealID=3kyxelVNePkxRSwLh%2FuuYmqXBHu1QD1HAr%2BYXab5CPw%3D",
+      "price": 1.99,
+      "original_price": 49.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233568-15",
+      "title": "RiMS Racing - European Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://cdn.fanatical.com/production/product/400x225/de0831e9-f54b-4970-95a0-683be2461be7.jpeg",
+      "url": "https://www.cheapshark.com/redirect?dealID=f84gDwKKJeX%2BUwCcdVFxQOxfsYvcHclwCZm9LLY85PY%3D",
+      "price": 2.38,
+      "original_price": 59.73,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233559-3",
+      "title": "RiMS Racing : European Manufacturers Deluxe Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/44b2e58059f24a6b988fc6115d109ea0/f4040ca084e943bc97ca74b7e8a4d99c.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=EZAwRBInTpGf1VOOAgk8LKjQthK5qPY65ZTavd5vvZg%3D",
+      "price": 2.18,
+      "original_price": 59.73,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233560-3",
+      "title": "RiMS Racing : Japanese Manufacturers Deluxe Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/55e03f21efa54f19876f864fc8d57ead/7d4a7ff3d9f946bdadef4edb47f362a3.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=KSfCf%2FzwQutlTMdyvOkPEaItYMtkK8fVNUd%2Fpey%2FnA0%3D",
+      "price": 2.18,
+      "original_price": 59.73,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233560-15",
+      "title": "RiMS Racing : Japanese Manufacturers Deluxe Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/55e03f21efa54f19876f864fc8d57ead/7d4a7ff3d9f946bdadef4edb47f362a3.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=BnaBv1LOFpbNV238kBvrcb4ajov3UJAsFl5S97vT2X8%3D",
+      "price": 2.38,
+      "original_price": 59.73,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233561-3",
+      "title": "Rims Racing : Ultimate Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/e1cdac10807b4dd78337834ab4ca1837/a21ed18dfb334b8481276f4d5a4a538b.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=pL0ycMYPaE%2BwgqKKjSfUcEa3U1w8H9Zg6ao93asq7g0%3D",
+      "price": 2.54,
+      "original_price": 69.51,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-233561-15",
+      "title": "Rims Racing : Ultimate Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/e1cdac10807b4dd78337834ab4ca1837/a21ed18dfb334b8481276f4d5a4a538b.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=gLLhgkZMQCuLr8dQyDKq3a71LAK8fXViVwc5oNbLhsY%3D",
+      "price": 2.78,
+      "original_price": 69.51,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "竞速"
+      ]
+    },
+    {
+      "id": "cs-197886-21",
+      "title": "Sentinels of the Multiverse - Season Pass 1",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://www.wingamestore.com/images_boxshots/master/sentinels-of-the-multiverse-season-pass-1-1550381788.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=yi9uaQNYF70Vwmwvwx4ESFIbIG7dB5r2MepnACHPq0g%3D",
+      "price": 1.09,
+      "original_price": 24.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-185150-21",
+      "title": "Sentinels of the Multiverse - Season Pass 2",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://cdn.fanatical.com/production/product/400x225/ddccd59e-59e0-4514-a27e-f8e35968929f.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=Ng%2BUanUPWDcJ1IVZGPNsjm4BfSsoEvq1lh0xRWSLI3k%3D",
+      "price": 1.09,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-199692-3",
+      "title": "Seven: Enhanced Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471010/capsule_231x87.jpg?t=1776089645",
+      "url": "https://www.cheapshark.com/redirect?dealID=yQQ8CoM1Rm4kyjaXtmGYNWkZq1Syxmz6PuhF8zQxx18%3D",
+      "price": 1.25,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-273928-3",
+      "title": "Suicide Squad: Kill the Justice League",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/capsule_231x87.jpg?t=1777940046",
+      "url": "https://www.cheapshark.com/redirect?dealID=ER%2FfOp0PmIbG%2BkoMMkNkd8JljZgzqnQqdZLU%2Bz1MekQ%3D",
+      "price": 2.91,
+      "original_price": 69.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-278525-3",
+      "title": "Suicide Squad: Kill the Justice League - Deluxe Edition",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/98fb0e76d36341cea0f0ca36ce9c08c6/f08e60d2766549d6b1e89e25444a00e8.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=iirL%2BohewxhLZZSW7iig94q3r286K4MCAiVCYnSS%2FZg%3D",
+      "price": 4.15,
+      "original_price": 99.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-144473-15",
+      "title": "The Daedalic Armageddon Bundle",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/55062/capsule_231x87.jpg?t=1447457405",
+      "url": "https://www.cheapshark.com/redirect?dealID=P7O6uCR4pib4i8szIbn9GS6xG3j5kC17medHySydoRU%3D",
+      "price": 3.99,
+      "original_price": 99.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-244891-1",
+      "title": "The Gunk",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087760/capsule_231x87.jpg?t=1759331134",
+      "url": "https://www.cheapshark.com/redirect?dealID=mdMzee7%2FUQjqsCNkD%2B0H4qZygSuaJJpCnp2qy5pt32w%3D",
+      "price": 1.84,
+      "original_price": 44.98,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-254342-1",
+      "title": "Togges",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1550270/capsule_231x87.jpg?t=1759330676",
+      "url": "https://www.cheapshark.com/redirect?dealID=XP7MeuV0MEBUTi9W%2F5%2Bk1aWiPcRQekjRsQyJVK6w87w%3D",
+      "price": 1.84,
+      "original_price": 44.98,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-279822-15",
+      "title": "War Hospital",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1553000/capsule_231x87.jpg?t=1764149578",
+      "url": "https://www.cheapshark.com/redirect?dealID=tzdMxaAa0rIjABUDZiwsGPGZNafyzdYdhw%2FsCkCS5Ug%3D",
+      "price": 1.19,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-281083-15",
+      "title": "War Hospital - Supporter Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://sttc.gamersgate.com/images/product/war-hospital-supporter-edition/cover-180-c6d380.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=7IFVUOQMTpO5xdD25CPTsz4mBtrbYX5AUZvfwmI7aH4%3D",
+      "price": 1.58,
+      "original_price": 39.56,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-199102-15",
+      "title": "Warhammer: Chaosbane",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774241/capsule_231x87.jpg?t=1778175102",
+      "url": "https://www.cheapshark.com/redirect?dealID=WCbhwmNTrHF9umlo6i84RLQNt%2BITBctkE0qc%2FFCQkxc%3D",
+      "price": 1.19,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-222879-15",
+      "title": "Warhammer: Chaosbane - Slayer Edition",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://sttc.gamersgate.com/images/product/warhammer-chaosbane-slayer-edition/cover-180-31bb27.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=wVTwDQ%2BQBTHeB1%2BY7EPru1YTtisxs7mZOHbY6W03Hls%3D",
+      "price": 1.59,
+      "original_price": 39.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-206403-3",
+      "title": "Zombie Army 4: Dead War",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/capsule_231x87.jpg?t=1786965015",
+      "url": "https://www.cheapshark.com/redirect?dealID=hGUUSSX1YCsqMByALOSKB%2FNaVza4cZS53vt8giMp06U%3D",
+      "price": 1.83,
+      "original_price": 49.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-206403-15",
+      "title": "Zombie Army 4: Dead War",
+      "platform": "GamersGate",
+      "platforms": [
+        "GamersGate"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/capsule_231x87.jpg?t=1786965015",
+      "url": "https://www.cheapshark.com/redirect?dealID=t%2BA9MXRQL0BNUeLWccPP%2BMv2iIfSEWVg9KSivdgwjTo%3D",
+      "price": 1.99,
+      "original_price": 49.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-246968-3",
+      "title": "Zorro The Chronicles",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1571460/capsule_231x87.jpg?t=1764149285",
+      "url": "https://www.cheapshark.com/redirect?dealID=UvbV%2BS%2FJmYKaw5kXyXWBawBZJjiYVNDV6DNO1NhMtzk%3D",
+      "price": 1.1,
+      "original_price": 29.99,
+      "discount": 96,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-334315-25",
+      "title": "Alp Muhafiz : Orkan",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://cdn1.epicgames.com/spt-assets/8524865c05a341fb836aeef0b7985d94/alp-muhafiz--orkan-wvy7k.png",
+      "url": "https://www.cheapshark.com/redirect?dealID=edO%2B6wfgWE%2Fwc%2BHauKQb5na5WcjraNY2XUZUTfou8Us%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-309561-7",
+      "title": "Apocalipsis: Wormwood Edition",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://images.gog-statics.com/0a342a76ed1894f65d74ffbed39e2a8e27a72d34c80c85a2d7701a04a172a43c_product_tile_117h.webp",
+      "url": "https://www.cheapshark.com/redirect?dealID=6DXmDGKUvZwVE14YECsnwzE%2BsFsfKVLkfq6W%2BblkvRU%3D",
+      "price": 0.49,
+      "original_price": 9.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-332805-1",
+      "title": "Aswang Detective: The Case of New York",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2197170/capsule_231x87.jpg?t=1765895987",
+      "url": "https://www.cheapshark.com/redirect?dealID=bnAbWme3CjAb99%2Bhec4FO5emnwKfMiCn0c4UXxY8Hmo%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-battlefield-2042-Epic",
       "title": "Battlefield 2042",
       "platform": "Epic",
@@ -1218,6 +2075,46 @@
       ]
     },
     {
+      "id": "cs-232307-7",
+      "title": "Cris Tales Original Soundtrack",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://images.greenmangaming.com/a4089dc596014a8bb692b1565158791b/8a59bc3531d5450db40cabfa2020aeee.jpg",
+      "url": "https://www.cheapshark.com/redirect?dealID=HUW8W4SaZ1sVV%2FjQ7iJsn2q7X87LZwoVYR8sAVJPz04%3D",
+      "price": 0.49,
+      "original_price": 9.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-330350-25",
+      "title": "Donation Voice Pack",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://cdn1.epicgames.com/spt-assets/29e8ca8c34de49e3ac64bdb043982082/prophuntfps-m97co.png",
+      "url": "https://www.cheapshark.com/redirect?dealID=DTtj5LAhgHvYt5EgxQZNVeTDH5SHuemNeU9DrRhFpC4%3D",
+      "price": 0.29,
+      "original_price": 5.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-hogwarts-legacy-Steam",
       "title": "Hogwarts Legacy",
       "platform": "Steam",
@@ -1247,6 +2144,86 @@
       ]
     },
     {
+      "id": "cs-341169-1",
+      "title": "Lasertron",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1488060/capsule_231x87.jpg?t=1769123655",
+      "url": "https://www.cheapshark.com/redirect?dealID=EJtUkpW16%2BdAZ5W2Fhj%2BgZ4YztaZIj%2BseC7%2BwOwxKlE%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-177855-1",
+      "title": "Neon",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1505460/capsule_231x87.jpg?t=1696704767",
+      "url": "https://www.cheapshark.com/redirect?dealID=ztxpvFi%2F83s0H1Iz5msOghDRty2M6jNxc0d6VxszWl8%3D",
+      "price": 0.84,
+      "original_price": 16.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-226113-1",
+      "title": "One Shell Straight to Hell",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1330370/capsule_231x87.jpg?t=1782992358",
+      "url": "https://www.cheapshark.com/redirect?dealID=rjg5LcoUfNlncMPp0INWvCvyKzK%2FQGo%2BQDHgd7U9SgI%3D",
+      "price": 1.9,
+      "original_price": 39.98,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-205784-1",
+      "title": "Particle Wars",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1160700/capsule_231x87.jpg?t=1749547674",
+      "url": "https://www.cheapshark.com/redirect?dealID=3iIHnZx8zNxsAyMKBckQxFNkkRHUp674imTcD26Tswg%3D",
+      "price": 0.84,
+      "original_price": 16.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-sid-meier-s-civilization-v-Steam",
       "title": "Sid Meier's Civilization® V",
       "platform": "Steam",
@@ -1270,6 +2247,86 @@
       "genre_raw": [
         "Strategy"
       ]
+    },
+    {
+      "id": "cs-157801-1",
+      "title": "Super Switch",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/521430/capsule_231x87.jpg?t=1613074226",
+      "url": "https://www.cheapshark.com/redirect?dealID=%2Fc35V7i5wri0Q6DVGelbBolgLoueRc3LqAd9Ytkh2zU%3D",
+      "price": 0.84,
+      "original_price": 16.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-287469-7",
+      "title": "The Black Within",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2372870/capsule_231x87.jpg?t=1793798297",
+      "url": "https://www.cheapshark.com/redirect?dealID=%2BRXts37PeHxK9HoyWQ8TtsiJyCCyMOarClCQJl%2FM6LE%3D",
+      "price": 0.49,
+      "original_price": 9.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-219766-25",
+      "title": "The Divine Invasion",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1346960/d358097c756ee6a65a4c7eea28e88523b95f0d91/capsule_231x87.jpg?t=1774290823",
+      "url": "https://www.cheapshark.com/redirect?dealID=amyDTbJda4JMYreoc9qmE6%2B39Kxfds2FnTbSTabm%2Fsw%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-315523-7",
+      "title": "The Green Light",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962950/af76a3615c892059a8d74fddc2e761c4855baf22/capsule_231x87.jpg?t=1770198609",
+      "url": "https://www.cheapshark.com/redirect?dealID=rbmtnVnnKGdKZzuZXIul%2B5kn%2B8YqZ2lejiWitMKgKIo%3D",
+      "price": 0.49,
+      "original_price": 9.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-the-witcher-2-assassins-of-kings-enhanced-edition-GOG",
@@ -1326,6 +2383,46 @@
       ]
     },
     {
+      "id": "cs-339447-1",
+      "title": "Upstream Ante",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2940560/capsule_231x87.jpg?t=1729909036",
+      "url": "https://www.cheapshark.com/redirect?dealID=uwdk15qQggd4k0KF3ZInrK5%2Feq4QH%2FVpgj6u3x0nfzU%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
+      "id": "cs-332803-1",
+      "title": "Via Mortis",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1987550/capsule_231x87.jpg?t=1766062163",
+      "url": "https://www.cheapshark.com/redirect?dealID=wK4EnlIPRU8KIS%2FlRsOY0CxZZm35zqdilAVebYaokt4%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-warhammer-vermintide-2-Steam",
       "title": "Warhammer: Vermintide 2",
       "platform": "Steam",
@@ -1352,6 +2449,28 @@
         "Action",
         "Indie",
         "RPG"
+      ]
+    },
+    {
+      "id": "cs-279712-25",
+      "title": "Worker Simulator",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://cdn1.epicgames.com/spt-assets/48e3b70dc9274640a936aac55ffb1568/worker-simulator-6o5v5.png",
+      "url": "https://www.cheapshark.com/redirect?dealID=UH8fw3trw6v75gDxQPzo0lylDMWWRs82Jj86fB%2FdE7g%3D",
+      "price": 0.74,
+      "original_price": 14.99,
+      "discount": 95,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": null,
+      "source": "CheapShark",
+      "description": "",
+      "genres": [
+        "模拟经营"
       ]
     },
     {
@@ -5030,6 +6149,33 @@
       ]
     },
     {
+      "id": "gcg-silent-hill-f-Xbox",
+      "title": "SILENT HILL f",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/2872",
+      "url": "https://getcheapgames.com/game/silent-hill-f",
+      "price": 15.27,
+      "original_price": 69.99,
+      "discount": 78,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · HRK Game",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "gcg-street-fighter-6-Xbox",
       "title": "Street Fighter™ 6",
       "platform": "Xbox",
@@ -5436,33 +6582,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-silent-hill-f-Xbox",
-      "title": "SILENT HILL f",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/2872",
-      "url": "https://getcheapgames.com/game/silent-hill-f",
-      "price": 17.31,
-      "original_price": 69.99,
-      "discount": 75,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
       "description": "类型：Action、Adventure",
       "genres": [
         "动作",
@@ -6920,6 +8039,26 @@
       "genres": []
     },
     {
+      "id": "steam-367520",
+      "title": "Hollow Knight",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/f30cc19e25cce7e46cd7dfe89f3ee7852e634232/capsule_616x353.jpg?t=1776125684",
+      "url": "https://store.steampowered.com/app/367520/",
+      "price": 29.0,
+      "original_price": 58.0,
+      "discount": 50,
+      "currency": "CNY",
+      "end_at": "2026-12-14T18:00:00+00:00",
+      "start_at": null,
+      "source": "Steam 官方",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-sid-meiers-civilization-vi-Switch",
       "title": "Sid Meier’s Civilization® VI",
       "platform": "Switch",
@@ -8337,26 +9476,6 @@
         "Adventure",
         "Casual"
       ]
-    },
-    {
-      "id": "steam-3797790",
-      "title": "地渊珠宝匠",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/f3bb052a1eb8231031090f1f7a73002acb73bd24/capsule_616x353_schinese.jpg?t=1796899207",
-      "url": "https://store.steampowered.com/app/3797790/",
-      "price": 48.4,
-      "original_price": 55.0,
-      "discount": 12,
-      "currency": "CNY",
-      "end_at": "2026-12-23T18:00:53+00:00",
-      "start_at": null,
-      "source": "Steam 官方",
-      "description": "",
-      "genres": []
     },
     {
       "id": "gcg-back-4-blood-PlayStation",

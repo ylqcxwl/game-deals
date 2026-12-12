@@ -541,6 +541,16 @@ def collect():
                 if raw:
                     item["description"] = "类型：" + "、".join(raw)
 
+    # 丢弃已过期的限免（部分数据源会残留），避免一键领取打开失效页面
+    now = datetime.now(timezone.utc)
+    before = len(unique)
+    unique = [item for item in unique if not (
+        item["kind"] == "free" and item.get("end_at") and normalize_date(item["end_at"])
+        and datetime.fromisoformat(normalize_date(item["end_at"])) < now
+    )]
+    if before - len(unique):
+        print(f"[CLEAN] 移除 {before - len(unique)} 条已过期限免")
+
     order = {"free": 0, "upcoming": 1, "f2p": 2, "deal": 3}
     unique.sort(key=lambda x: (order.get(x["kind"], 9), -(x.get("discount") or 0), x["title"]))
 

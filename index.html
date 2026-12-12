@@ -43,6 +43,20 @@
       </div>
     </section>
 
+    <section class="claim-bar" aria-label="一键领取">
+      <div class="claim-bar-copy">
+        <span class="claim-bar-icon" aria-hidden="true">🎁</span>
+        <div>
+          <strong>一键领取</strong>
+          <p id="claim-summary">正在统计可领取的限免游戏…</p>
+        </div>
+      </div>
+      <div class="claim-bar-actions">
+        <button type="button" class="btn-ghost" id="claim-open-panel">领取清单</button>
+        <button type="button" class="btn-claim" id="claim-all">🚀 全部打开领取页</button>
+      </div>
+    </section>
+
     <section class="toolbar" aria-label="筛选与搜索">
       <div class="tabs" id="kind-tabs" role="tablist" aria-label="按类型筛选">
         <button type="button" class="tab is-active" data-kind="all" role="tab" aria-selected="true">全部</button>
@@ -94,6 +108,24 @@
       <p class="disclaimer">数据由 GitHub Actions 定时抓取公开接口生成，仅供参考；价格、库存与领取资格以各商店页面为准。Epic 与 Steam 价格为中国区人民币，其他平台为接口返回的原始币种（多为美元/欧元）。</p>
     </section>
   </main>
+
+  <div class="drawer-mask" id="claim-mask" hidden></div>
+  <aside class="claim-drawer" id="claim-drawer" aria-label="领取清单" hidden>
+    <header class="drawer-head">
+      <div>
+        <h2>🎁 领取清单</h2>
+        <p id="drawer-sub">统计中…</p>
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="关闭领取清单">×</button>
+    </header>
+    <div class="drawer-tools">
+      <button type="button" class="btn-claim" id="drawer-claim-all">🚀 一键打开全部</button>
+      <button type="button" class="btn-ghost" id="drawer-copy">复制全部链接</button>
+      <button type="button" class="btn-ghost" id="drawer-reset">重置标记</button>
+    </div>
+    <p class="drawer-tip" id="drawer-tip">打开官方领取页后，若浏览器已登录对应商店，按页面提示点「获取 / 下单」即可完成领取。本站不接触任何账号信息。</p>
+    <div class="drawer-list" id="drawer-list"></div>
+  </aside>
 
   <footer class="site-footer">
     <div class="wrap">

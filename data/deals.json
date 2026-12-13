@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T12:45:52.461955+00:00",
-  "item_count": 439,
+  "updated_at": "2026-12-13T07:09:35.606895+00:00",
+  "item_count": 415,
   "sources": [
     {
       "name": "Epic 官方",
@@ -26,7 +26,7 @@
     {
       "name": "getcheapgames 折扣",
       "status": "ok",
-      "count": 352
+      "count": 328
     },
     {
       "name": "getcheapgames 限免",
@@ -651,56 +651,6 @@
       ]
     },
     {
-      "id": "gcg-doom-eternal-PC",
-      "title": "DOOM Eternal",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221380",
-      "url": "https://getcheapgames.com/game/doom-eternal",
-      "price": 0.58,
-      "original_price": 59.99,
-      "discount": 99,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-fallout-76-PC",
-      "title": "Fallout 76",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221478",
-      "url": "https://getcheapgames.com/game/fallout-76",
-      "price": 0.58,
-      "original_price": 39.99,
-      "discount": 99,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：RPG",
-      "genres": [
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "RPG"
-      ]
-    },
-    {
       "id": "gcg-lords-of-the-fallen-Steam",
       "title": "Lords of the Fallen",
       "platform": "Steam",
@@ -785,64 +735,6 @@
         "Indie",
         "RPG",
         "Strategy"
-      ]
-    },
-    {
-      "id": "gcg-battlefield-2042-PC",
-      "title": "Battlefield 2042",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221358",
-      "url": "https://getcheapgames.com/game/battlefield-2042",
-      "price": 1.79,
-      "original_price": 59.99,
-      "discount": 97,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure、Casual",
-      "genres": [
-        "动作",
-        "冒险",
-        "休闲"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ]
-    },
-    {
-      "id": "gcg-battlefield-2042-Xbox",
-      "title": "Battlefield 2042",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221358",
-      "url": "https://getcheapgames.com/game/battlefield-2042",
-      "price": 2.07,
-      "original_price": 59.99,
-      "discount": 97,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure、Casual",
-      "genres": [
-        "动作",
-        "冒险",
-        "休闲"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Casual"
       ]
     },
     {
@@ -1197,7 +1089,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/78353",
       "url": "https://getcheapgames.com/game/killing-floor",
-      "price": 0.74,
+      "price": 0.75,
       "original_price": 19.99,
       "discount": 96,
       "currency": "EUR",
@@ -1267,7 +1159,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221418",
       "url": "https://getcheapgames.com/game/metro-exodus",
-      "price": 2.59,
+      "price": 2.55,
       "original_price": 59.99,
       "discount": 96,
       "currency": "EUR",
@@ -1292,7 +1184,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221456",
       "url": "https://getcheapgames.com/game/middle-earth-shadow-of-war",
-      "price": 2.35,
+      "price": 2.29,
       "original_price": 59.99,
       "discount": 96,
       "currency": "EUR",
@@ -2000,6 +1892,35 @@
       ]
     },
     {
+      "id": "gcg-battlefield-2042-Xbox",
+      "title": "Battlefield 2042",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221358",
+      "url": "https://getcheapgames.com/game/battlefield-2042",
+      "price": 2.73,
+      "original_price": 59.99,
+      "discount": 95,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、Casual",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
+    },
+    {
       "id": "gcg-battlefield-4-Xbox",
       "title": "Battlefield 4",
       "platform": "Xbox",
@@ -2070,31 +1991,6 @@
       "source": "CheapShark",
       "description": "",
       "genres": []
-    },
-    {
-      "id": "gcg-call-of-juarez-gunslinger-Steam",
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221848",
-      "url": "https://getcheapgames.com/game/call-of-juarez-gunslinger",
-      "price": 0.66,
-      "original_price": 12.49,
-      "discount": 95,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
     },
     {
       "id": "cs-232307-7",
@@ -2365,7 +2261,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/3447",
       "url": "https://getcheapgames.com/game/this-war-of-mine",
-      "price": 0.88,
+      "price": 0.86,
       "original_price": 18.99,
       "discount": 95,
       "currency": "EUR",
@@ -2505,31 +2401,6 @@
       ]
     },
     {
-      "id": "gcg-bioshock-infinite-Steam",
-      "title": "BioShock Infinite",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/179",
-      "url": "https://getcheapgames.com/game/bioshock-infinite",
-      "price": 1.84,
-      "original_price": 29.99,
-      "discount": 94,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
       "id": "gcg-don-t-starve-together-Steam",
       "title": "Don't Starve Together",
       "platform": "Steam",
@@ -2563,35 +2434,6 @@
       ]
     },
     {
-      "id": "gcg-dying-light-2-stay-human-reloaded-edition-Steam",
-      "title": "Dying Light 2 Stay Human: Reloaded Edition",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/79930",
-      "url": "https://getcheapgames.com/game/dying-light-2-stay-human-reloaded-edition",
-      "price": 3.86,
-      "original_price": 59.99,
-      "discount": 94,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ]
-    },
-    {
       "id": "gcg-frostpunk-Steam",
       "title": "Frostpunk",
       "platform": "Steam",
@@ -2601,7 +2443,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/1367",
       "url": "https://getcheapgames.com/game/frostpunk",
-      "price": 1.87,
+      "price": 1.85,
       "original_price": 29.99,
       "discount": 94,
       "currency": "EUR",
@@ -2684,42 +2526,13 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221396",
       "url": "https://getcheapgames.com/game/kingdom-come-deliverance",
-      "price": 2.77,
+      "price": 2.79,
       "original_price": 49.99,
       "discount": 94,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-kingdom-come-deliverance-PC",
-      "title": "Kingdom Come: Deliverance",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221396",
-      "url": "https://getcheapgames.com/game/kingdom-come-deliverance",
-      "price": 3.03,
-      "original_price": 49.99,
-      "discount": 94,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
       "description": "类型：Action、Adventure、RPG",
       "genres": [
         "动作",
@@ -2742,13 +2555,13 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221418",
       "url": "https://getcheapgames.com/game/metro-exodus",
-      "price": 2.45,
+      "price": 2.42,
       "original_price": 39.99,
       "discount": 94,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Eneba",
+      "source": "getcheapgames · Kinguin",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -2798,7 +2611,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221408",
       "url": "https://getcheapgames.com/game/rise-of-the-tomb-raider",
-      "price": 2.89,
+      "price": 2.88,
       "original_price": 49.99,
       "discount": 94,
       "currency": "EUR",
@@ -2897,69 +2710,17 @@
       ]
     },
     {
-      "id": "gcg-call-of-juarez-gunslinger-PC",
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221848",
-      "url": "https://getcheapgames.com/game/call-of-juarez-gunslinger",
-      "price": 0.91,
-      "original_price": 12.49,
-      "discount": 93,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-chivalry-medieval-warfare-Steam",
-      "title": "Chivalry: Medieval Warfare",
+      "id": "gcg-bioshock-infinite-Steam",
+      "title": "BioShock Infinite",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221590",
-      "url": "https://getcheapgames.com/game/chivalry-medieval-warfare",
-      "price": 1.18,
-      "original_price": 17.99,
-      "discount": 93,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Indie",
-      "genres": [
-        "动作",
-        "独立"
-      ],
-      "genre_raw": [
-        "Action",
-        "Indie"
-      ]
-    },
-    {
-      "id": "gcg-doom-eternal-Steam",
-      "title": "DOOM Eternal",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221380",
-      "url": "https://getcheapgames.com/game/doom-eternal",
-      "price": 4.45,
-      "original_price": 59.99,
+      "image": "https://getcheapgames.com/media/products/covers/179",
+      "url": "https://getcheapgames.com/game/bioshock-infinite",
+      "price": 1.99,
+      "original_price": 29.99,
       "discount": 93,
       "currency": "EUR",
       "end_at": null,
@@ -2983,7 +2744,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/925",
       "url": "https://getcheapgames.com/game/disco-elysium-the-final-cut",
-      "price": 2.39,
+      "price": 2.38,
       "original_price": 32.59,
       "discount": 93,
       "currency": "EUR",
@@ -2995,6 +2756,35 @@
         "角色扮演"
       ],
       "genre_raw": [
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-dying-light-2-stay-human-reloaded-edition-Steam",
+      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/79930",
+      "url": "https://getcheapgames.com/game/dying-light-2-stay-human-reloaded-edition",
+      "price": 4.01,
+      "original_price": 59.99,
+      "discount": 93,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
         "RPG"
       ]
     },
@@ -3035,7 +2825,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/1499",
       "url": "https://getcheapgames.com/game/green-hell",
-      "price": 1.49,
+      "price": 1.54,
       "original_price": 20.99,
       "discount": 93,
       "currency": "EUR",
@@ -3057,33 +2847,6 @@
       ]
     },
     {
-      "id": "gcg-mordhau-Steam",
-      "title": "MORDHAU",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221451",
-      "url": "https://getcheapgames.com/game/mordhau",
-      "price": 1.93,
-      "original_price": 28.99,
-      "discount": 93,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · HRK Game",
-      "description": "类型：Action、Indie",
-      "genres": [
-        "动作",
-        "独立"
-      ],
-      "genre_raw": [
-        "Action",
-        "Indie"
-      ]
-    },
-    {
       "id": "gcg-metro-2033-redux-Steam",
       "title": "Metro 2033 Redux",
       "platform": "Steam",
@@ -3100,56 +2863,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · K4G",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-exodus-PC",
-      "title": "Metro Exodus",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221418",
-      "url": "https://getcheapgames.com/game/metro-exodus",
-      "price": 2.94,
-      "original_price": 39.99,
-      "discount": 93,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-mortal-kombat-11-PC",
-      "title": "Mortal Kombat 11",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/2112",
-      "url": "https://getcheapgames.com/game/mortal-kombat-11",
-      "price": 3.99,
-      "original_price": 59.99,
-      "discount": 93,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -3243,7 +2956,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/718",
       "url": "https://getcheapgames.com/game/darkest-dungeon",
-      "price": 1.82,
+      "price": 1.86,
       "original_price": 22.99,
       "discount": 92,
       "currency": "EUR",
@@ -3263,51 +2976,22 @@
       ]
     },
     {
-      "id": "gcg-dying-light-Steam",
-      "title": "Dying Light",
-      "platform": "Steam",
+      "id": "gcg-dying-light-2-stay-human-reloaded-edition-Xbox",
+      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "platform": "Xbox",
       "platforms": [
-        "Steam"
+        "Xbox"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221344",
-      "url": "https://getcheapgames.com/game/dying-light",
-      "price": 1.94,
-      "original_price": 24.99,
+      "image": "https://getcheapgames.com/media/products/covers/79930",
+      "url": "https://getcheapgames.com/game/dying-light-2-stay-human-reloaded-edition",
+      "price": 4.87,
+      "original_price": 59.99,
       "discount": 92,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-dying-light-PC",
-      "title": "Dying Light",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221344",
-      "url": "https://getcheapgames.com/game/dying-light",
-      "price": 2.07,
-      "original_price": 24.99,
-      "discount": 92,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
       "description": "类型：Action、Adventure、RPG",
       "genres": [
         "动作",
@@ -3375,34 +3059,28 @@
       ]
     },
     {
-      "id": "gcg-human-fall-flat-PC",
-      "title": "Human Fall Flat",
-      "platform": "PC",
+      "id": "gcg-killing-floor-2-Xbox",
+      "title": "Killing Floor 2",
+      "platform": "Xbox",
       "platforms": [
-        "PC"
+        "Xbox"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/1666",
-      "url": "https://getcheapgames.com/game/human-fall-flat",
-      "price": 1.15,
-      "original_price": 14.99,
+      "image": "https://getcheapgames.com/media/products/covers/1775",
+      "url": "https://getcheapgames.com/game/killing-floor-2",
+      "price": 2.37,
+      "original_price": 27.99,
       "discount": 92,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Adventure、Casual、Indie、Simulation",
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action",
       "genres": [
-        "冒险",
-        "休闲",
-        "独立",
-        "模拟经营"
+        "动作"
       ],
       "genre_raw": [
-        "Adventure",
-        "Casual",
-        "Indie",
-        "Simulation"
+        "Action"
       ]
     },
     {
@@ -3435,53 +3113,30 @@
       ]
     },
     {
-      "id": "gcg-metro-last-light-redux-Steam",
-      "title": "Metro: Last Light Redux",
+      "id": "gcg-mordhau-Steam",
+      "title": "MORDHAU",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.64,
-      "original_price": 19.99,
+      "image": "https://getcheapgames.com/media/products/covers/221451",
+      "url": "https://getcheapgames.com/game/mordhau",
+      "price": 1.88,
+      "original_price": 24.99,
       "discount": 92,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · YuPlay",
-      "description": "类型：Action",
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Indie",
       "genres": [
-        "动作"
+        "动作",
+        "独立"
       ],
       "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-PC",
-      "title": "Metro: Last Light Redux",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.64,
-      "original_price": 19.99,
-      "discount": 92,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
+        "Action",
+        "Indie"
       ]
     },
     {
@@ -3568,6 +3223,35 @@
       ]
     },
     {
+      "id": "gcg-battlefield-2042-PC",
+      "title": "Battlefield 2042",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221358",
+      "url": "https://getcheapgames.com/game/battlefield-2042",
+      "price": 5.57,
+      "original_price": 59.99,
+      "discount": 91,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、Casual",
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
+    },
+    {
       "id": "gcg-borderlands-2-Steam",
       "title": "Borderlands 2",
       "platform": "Steam",
@@ -3577,7 +3261,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221372",
       "url": "https://getcheapgames.com/game/borderlands-2",
-      "price": 2.58,
+      "price": 2.59,
       "original_price": 29.99,
       "discount": 91,
       "currency": "EUR",
@@ -3647,44 +3331,17 @@
       ]
     },
     {
-      "id": "gcg-detroit-become-human-Steam",
-      "title": "Detroit: Become Human",
+      "id": "gcg-dying-light-Steam",
+      "title": "Dying Light",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/889",
-      "url": "https://getcheapgames.com/game/detroit-become-human",
-      "price": 3.75,
-      "original_price": 39.99,
-      "discount": 91,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · K4G",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-dying-light-2-stay-human-reloaded-edition-Xbox",
-      "title": "Dying Light 2 Stay Human: Reloaded Edition",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/79930",
-      "url": "https://getcheapgames.com/game/dying-light-2-stay-human-reloaded-edition",
-      "price": 5.27,
-      "original_price": 59.99,
+      "image": "https://getcheapgames.com/media/products/covers/221344",
+      "url": "https://getcheapgames.com/game/dying-light",
+      "price": 2.14,
+      "original_price": 24.99,
       "discount": 91,
       "currency": "EUR",
       "end_at": null,
@@ -3719,56 +3376,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-killing-floor-2-Xbox",
-      "title": "Killing Floor 2",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/1775",
-      "url": "https://getcheapgames.com/game/killing-floor-2",
-      "price": 2.45,
-      "original_price": 27.99,
-      "discount": 91,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-Xbox",
-      "title": "Metro: Last Light Redux",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.71,
-      "original_price": 19.99,
-      "discount": 91,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -3859,6 +3466,35 @@
       ]
     },
     {
+      "id": "gcg-assassin-s-creed-origins-Steam",
+      "title": "Assassin's Creed Origins",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/724207",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-origins",
+      "price": 6.02,
+      "original_price": 59.99,
+      "discount": 90,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
       "id": "gcg-borderlands-3-Epic",
       "title": "Borderlands 3",
       "platform": "Epic",
@@ -3933,6 +3569,33 @@
       "source": "Steam 官方",
       "description": "",
       "genres": []
+    },
+    {
+      "id": "gcg-frostpunk-GOG",
+      "title": "Frostpunk",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/1367",
+      "url": "https://getcheapgames.com/game/frostpunk",
+      "price": 2.99,
+      "original_price": 29.99,
+      "discount": 90,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
     },
     {
       "id": "gcg-metro-2033-redux-GOG",
@@ -4010,78 +3673,32 @@
       ]
     },
     {
-      "id": "gcg-metro-exodus-Epic",
-      "title": "Metro Exodus",
-      "platform": "Epic",
-      "platforms": [
-        "Epic"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221418",
-      "url": "https://getcheapgames.com/game/metro-exodus",
-      "price": 2.99,
-      "original_price": 29.99,
-      "discount": 90,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Epic Games Store",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-GOG",
-      "title": "Metro: Last Light Redux",
+      "id": "gcg-middle-earth-shadow-of-war-GOG",
+      "title": "Middle-earth™: Shadow of War™",
       "platform": "GOG",
       "platforms": [
         "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.99,
-      "original_price": 19.99,
+      "image": "https://getcheapgames.com/media/products/covers/221456",
+      "url": "https://getcheapgames.com/game/middle-earth-shadow-of-war",
+      "price": 3.99,
+      "original_price": 39.99,
       "discount": 90,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · GOG",
-      "description": "类型：Action",
+      "description": "类型：Action、Adventure、RPG",
       "genres": [
-        "动作"
+        "动作",
+        "冒险",
+        "角色扮演"
       ],
       "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-PlayStation",
-      "title": "Metro: Last Light Redux",
-      "platform": "PlayStation",
-      "platforms": [
-        "PlayStation"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.99,
-      "original_price": 19.99,
-      "discount": 90,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · PlayStation Store",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
+        "Action",
+        "Adventure",
+        "RPG"
       ]
     },
     {
@@ -4116,30 +3733,34 @@
       ]
     },
     {
-      "id": "gcg-resident-evil-4-PC",
-      "title": "Resident Evil 4",
-      "platform": "PC",
+      "id": "gcg-people-playground-GOG",
+      "title": "People Playground",
+      "platform": "GOG",
       "platforms": [
-        "PC"
+        "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/2630",
-      "url": "https://getcheapgames.com/game/resident-evil-4",
-      "price": 4.03,
-      "original_price": 39.99,
+      "image": "https://getcheapgames.com/media/products/covers/221351",
+      "url": "https://getcheapgames.com/game/people-playground",
+      "price": 0.79,
+      "original_price": 8.19,
       "discount": 90,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure",
+      "source": "getcheapgames · GOG",
+      "description": "类型：Action、Casual、Indie、Simulation",
       "genres": [
         "动作",
-        "冒险"
+        "休闲",
+        "独立",
+        "模拟经营"
       ],
       "genre_raw": [
         "Action",
-        "Adventure"
+        "Casual",
+        "Indie",
+        "Simulation"
       ]
     },
     {
@@ -4206,36 +3827,9 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/725894",
       "url": "https://getcheapgames.com/game/watch-dogs-2",
-      "price": 5.01,
+      "price": 5.19,
       "original_price": 49.99,
       "discount": 90,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-batman-arkham-knight-Steam",
-      "title": "Batman™: Arkham Knight",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221424",
-      "url": "https://getcheapgames.com/game/batman-arkham-knight",
-      "price": 2.16,
-      "original_price": 19.99,
-      "discount": 89,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
@@ -4357,6 +3951,35 @@
       ]
     },
     {
+      "id": "gcg-assassin-s-creed-odyssey-Steam",
+      "title": "Assassin's Creed Odyssey",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221387",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-odyssey",
+      "price": 7.49,
+      "original_price": 59.99,
+      "discount": 88,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
       "id": "gcg-back-4-blood-Xbox",
       "title": "Back 4 Blood",
       "platform": "Xbox",
@@ -4366,7 +3989,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/310",
       "url": "https://getcheapgames.com/game/back-4-blood",
-      "price": 7.0,
+      "price": 6.98,
       "original_price": 59.99,
       "discount": 88,
       "currency": "EUR",
@@ -4379,33 +4002,6 @@
       ],
       "genre_raw": [
         "Action"
-      ]
-    },
-    {
-      "id": "gcg-detroit-become-human-PC",
-      "title": "Detroit: Become Human",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/889",
-      "url": "https://getcheapgames.com/game/detroit-become-human",
-      "price": 4.96,
-      "original_price": 39.99,
-      "discount": 88,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
       ]
     },
     {
@@ -4494,6 +4090,35 @@
       ]
     },
     {
+      "id": "gcg-assassin-s-creed-origins-Xbox",
+      "title": "Assassin's Creed Origins",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/724207",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-origins",
+      "price": 7.99,
+      "original_price": 59.99,
+      "discount": 87,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
       "id": "gcg-assetto-corsa-Steam",
       "title": "Assetto Corsa",
       "platform": "Steam",
@@ -4559,7 +4184,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221417",
       "url": "https://getcheapgames.com/game/postal-2",
-      "price": 1.32,
+      "price": 1.3,
       "original_price": 9.99,
       "discount": 87,
       "currency": "EUR",
@@ -4631,66 +4256,6 @@
       ]
     },
     {
-      "id": "gcg-assassin-s-creed-origins-Xbox",
-      "title": "Assassin's Creed Origins",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/724207",
-      "url": "https://getcheapgames.com/game/assassin-s-creed-origins",
-      "price": 8.49,
-      "original_price": 59.99,
-      "discount": 86,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-assetto-corsa-Xbox",
-      "title": "Assetto Corsa",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221398",
-      "url": "https://getcheapgames.com/game/assetto-corsa",
-      "price": 2.74,
-      "original_price": 19.99,
-      "discount": 86,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Indie、Racing、Simulation、Sports",
-      "genres": [
-        "独立",
-        "竞速",
-        "模拟经营",
-        "Sports"
-      ],
-      "genre_raw": [
-        "Indie",
-        "Racing",
-        "Simulation",
-        "Sports"
-      ]
-    },
-    {
       "id": "gcg-the-outlast-trials-Xbox",
       "title": "The Outlast Trials",
       "platform": "Xbox",
@@ -4720,32 +4285,34 @@
       ]
     },
     {
-      "id": "gcg-assassin-s-creed-origins-Steam",
-      "title": "Assassin's Creed Origins",
-      "platform": "Steam",
+      "id": "gcg-assetto-corsa-Xbox",
+      "title": "Assetto Corsa",
+      "platform": "Xbox",
       "platforms": [
-        "Steam"
+        "Xbox"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/724207",
-      "url": "https://getcheapgames.com/game/assassin-s-creed-origins",
-      "price": 8.99,
-      "original_price": 59.99,
+      "image": "https://getcheapgames.com/media/products/covers/221398",
+      "url": "https://getcheapgames.com/game/assetto-corsa",
+      "price": 2.99,
+      "original_price": 19.99,
       "discount": 85,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Steam",
-      "description": "类型：Action、Adventure、RPG",
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Indie、Racing、Simulation、Sports",
       "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
+        "独立",
+        "竞速",
+        "模拟经营",
+        "Sports"
       ],
       "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
+        "Indie",
+        "Racing",
+        "Simulation",
+        "Sports"
       ]
     },
     {
@@ -4828,31 +4395,6 @@
       ]
     },
     {
-      "id": "gcg-doom-eternal-Xbox",
-      "title": "DOOM Eternal",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221380",
-      "url": "https://getcheapgames.com/game/doom-eternal",
-      "price": 9.01,
-      "original_price": 59.99,
-      "discount": 85,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · K4G",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
       "id": "gcg-darkest-dungeon-Switch",
       "title": "Darkest Dungeon",
       "platform": "Switch",
@@ -4869,35 +4411,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Nintendo eShop",
-      "description": "类型：Indie、RPG、Strategy",
-      "genres": [
-        "独立",
-        "角色扮演",
-        "策略"
-      ],
-      "genre_raw": [
-        "Indie",
-        "RPG",
-        "Strategy"
-      ]
-    },
-    {
-      "id": "gcg-darkest-dungeon-GOG",
-      "title": "Darkest Dungeon",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/718",
-      "url": "https://getcheapgames.com/game/darkest-dungeon",
-      "price": 3.45,
-      "original_price": 22.99,
-      "discount": 85,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
       "description": "类型：Indie、RPG、Strategy",
       "genres": [
         "独立",
@@ -4947,7 +4460,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221478",
       "url": "https://getcheapgames.com/game/fallout-76",
-      "price": 6.06,
+      "price": 6.13,
       "original_price": 39.99,
       "discount": 85,
       "currency": "EUR",
@@ -4960,33 +4473,6 @@
       ],
       "genre_raw": [
         "RPG"
-      ]
-    },
-    {
-      "id": "gcg-frostpunk-GOG",
-      "title": "Frostpunk",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/1367",
-      "url": "https://getcheapgames.com/game/frostpunk",
-      "price": 4.49,
-      "original_price": 29.99,
-      "discount": 85,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Simulation、Strategy",
-      "genres": [
-        "模拟经营",
-        "策略"
-      ],
-      "genre_raw": [
-        "Simulation",
-        "Strategy"
       ]
     },
     {
@@ -5019,6 +4505,33 @@
       ]
     },
     {
+      "id": "gcg-resident-evil-4-Steam",
+      "title": "Resident Evil 4",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/2630",
+      "url": "https://getcheapgames.com/game/resident-evil-4",
+      "price": 6.01,
+      "original_price": 39.99,
+      "discount": 85,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "gcg-this-war-of-mine-GOG",
       "title": "This War of Mine",
       "platform": "GOG",
@@ -5048,6 +4561,62 @@
       ]
     },
     {
+      "id": "gcg-assassin-s-creed-odyssey-PC",
+      "title": "Assassin's Creed Odyssey",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221387",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-odyssey",
+      "price": 9.4,
+      "original_price": 59.99,
+      "discount": 84,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · K4G",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-convrgence-Steam",
+      "title": "CONVRGENCE",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/224544",
+      "url": "https://getcheapgames.com/game/convrgence",
+      "price": 3.28,
+      "original_price": 19.99,
+      "discount": 84,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "gcg-ghostrunner-Xbox",
       "title": "Ghostrunner",
       "platform": "Xbox",
@@ -5070,60 +4639,6 @@
       ],
       "genre_raw": [
         "Action"
-      ]
-    },
-    {
-      "id": "gcg-resident-evil-4-Steam",
-      "title": "Resident Evil 4",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/2630",
-      "url": "https://getcheapgames.com/game/resident-evil-4",
-      "price": 6.37,
-      "original_price": 39.99,
-      "discount": 84,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-batman-arkham-knight-Xbox",
-      "title": "Batman™: Arkham Knight",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221424",
-      "url": "https://getcheapgames.com/game/batman-arkham-knight",
-      "price": 3.33,
-      "original_price": 19.99,
-      "discount": 83,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
       ]
     },
     {
@@ -5151,35 +4666,6 @@
       "genre_raw": [
         "Action",
         "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-lords-of-the-fallen-PC",
-      "title": "Lords of the Fallen",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/1913",
-      "url": "https://getcheapgames.com/game/lords-of-the-fallen",
-      "price": 8.67,
-      "original_price": 49.99,
-      "discount": 83,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
       ]
     },
     {
@@ -5246,7 +4732,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/3044",
       "url": "https://getcheapgames.com/game/street-fighter-6",
-      "price": 10.11,
+      "price": 10.13,
       "original_price": 59.99,
       "discount": 83,
       "currency": "EUR",
@@ -5274,7 +4760,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221367",
       "url": "https://getcheapgames.com/game/the-elder-scrolls-v-skyrim-special-edition",
-      "price": 6.91,
+      "price": 6.92,
       "original_price": 39.99,
       "discount": 83,
       "currency": "EUR",
@@ -5315,6 +4801,60 @@
       ]
     },
     {
+      "id": "gcg-assassin-s-creed-odyssey-Xbox",
+      "title": "Assassin's Creed Odyssey",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221387",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-odyssey",
+      "price": 11.0,
+      "original_price": 59.99,
+      "discount": 82,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-bloons-td-6-Steam",
+      "title": "Bloons TD 6",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221346",
+      "url": "https://getcheapgames.com/game/bloons-td-6",
+      "price": 5.29,
+      "original_price": 29.99,
+      "discount": 82,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
+    },
+    {
       "id": "gcg-cyberpunk-2077-Steam",
       "title": "Cyberpunk 2077",
       "platform": "Steam",
@@ -5340,6 +4880,31 @@
       "genre_raw": [
         "RPG",
         "Open World"
+      ]
+    },
+    {
+      "id": "gcg-hunt-showdown-1896-Steam",
+      "title": "Hunt: Showdown 1896",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221370",
+      "url": "https://getcheapgames.com/game/hunt-showdown-1896",
+      "price": 7.18,
+      "original_price": 39.99,
+      "discount": 82,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
       ]
     },
     {
@@ -5430,53 +4995,32 @@
       ]
     },
     {
-      "id": "gcg-ghostrunner-PC",
-      "title": "Ghostrunner",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221573",
-      "url": "https://getcheapgames.com/game/ghostrunner",
-      "price": 5.75,
-      "original_price": 29.99,
-      "discount": 81,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-hunt-showdown-1896-Steam",
-      "title": "Hunt: Showdown 1896",
+      "id": "gcg-the-outlast-trials-Steam",
+      "title": "The Outlast Trials",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221370",
-      "url": "https://getcheapgames.com/game/hunt-showdown-1896",
-      "price": 7.7,
+      "image": "https://getcheapgames.com/media/products/covers/221452",
+      "url": "https://getcheapgames.com/game/the-outlast-trials",
+      "price": 7.1,
       "original_price": 39.99,
-      "discount": 81,
+      "discount": 82,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action",
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure、Indie",
       "genres": [
-        "动作"
+        "动作",
+        "冒险",
+        "独立"
       ],
       "genre_raw": [
-        "Action"
+        "Action",
+        "Adventure",
+        "Indie"
       ]
     },
     {
@@ -5504,37 +5048,6 @@
       "genre_raw": [
         "Action",
         "Indie"
-      ]
-    },
-    {
-      "id": "gcg-need-for-speed-heat-PC",
-      "title": "Need for Speed Heat",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/771425",
-      "url": "https://getcheapgames.com/game/need-for-speed-heat",
-      "price": 13.27,
-      "original_price": 69.99,
-      "discount": 81,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action、Adventure、Racing、Sports",
-      "genres": [
-        "动作",
-        "冒险",
-        "竞速",
-        "Sports"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Racing",
-        "Sports"
       ]
     },
     {
@@ -5619,113 +5132,32 @@
       ]
     },
     {
-      "id": "gcg-barotrauma-PC",
-      "title": "Barotrauma",
-      "platform": "PC",
+      "id": "gcg-darkest-dungeon-GOG",
+      "title": "Darkest Dungeon",
+      "platform": "GOG",
       "platforms": [
-        "PC"
+        "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/330",
-      "url": "https://getcheapgames.com/game/barotrauma",
-      "price": 5.0,
-      "original_price": 24.99,
+      "image": "https://getcheapgames.com/media/products/covers/718",
+      "url": "https://getcheapgames.com/game/darkest-dungeon",
+      "price": 4.49,
+      "original_price": 22.99,
       "discount": 80,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Indie、Simulation、Strategy",
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Indie、RPG、Strategy",
       "genres": [
-        "动作",
         "独立",
-        "模拟经营",
+        "角色扮演",
         "策略"
       ],
       "genre_raw": [
-        "Action",
         "Indie",
-        "Simulation",
+        "RPG",
         "Strategy"
-      ]
-    },
-    {
-      "id": "gcg-batman-arkham-knight-GOG",
-      "title": "Batman™: Arkham Knight",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221424",
-      "url": "https://getcheapgames.com/game/batman-arkham-knight",
-      "price": 3.99,
-      "original_price": 19.99,
-      "discount": 80,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-batman-arkham-knight-Epic",
-      "title": "Batman™: Arkham Knight",
-      "platform": "Epic",
-      "platforms": [
-        "Epic"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221424",
-      "url": "https://getcheapgames.com/game/batman-arkham-knight",
-      "price": 3.99,
-      "original_price": 19.99,
-      "discount": 80,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Epic Games Store",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
-      ]
-    },
-    {
-      "id": "gcg-call-of-juarez-gunslinger-GOG",
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221848",
-      "url": "https://getcheapgames.com/game/call-of-juarez-gunslinger",
-      "price": 2.49,
-      "original_price": 12.49,
-      "discount": 80,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
       ]
     },
     {
@@ -5756,33 +5188,6 @@
       ]
     },
     {
-      "id": "gcg-europa-universalis-iv-GOG",
-      "title": "Europa Universalis IV",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221445",
-      "url": "https://getcheapgames.com/game/europa-universalis-iv",
-      "price": 9.99,
-      "original_price": 49.99,
-      "discount": 80,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Simulation、Strategy",
-      "genres": [
-        "模拟经营",
-        "策略"
-      ],
-      "genre_raw": [
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
       "id": "gcg-fallout-76-PlayStation",
       "title": "Fallout 76",
       "platform": "PlayStation",
@@ -5805,6 +5210,33 @@
       ],
       "genre_raw": [
         "RPG"
+      ]
+    },
+    {
+      "id": "gcg-it-takes-two-Epic",
+      "title": "It Takes Two",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221368",
+      "url": "https://getcheapgames.com/game/it-takes-two",
+      "price": 7.99,
+      "original_price": 39.99,
+      "discount": 80,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Epic Games Store",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
       ]
     },
     {
@@ -5916,6 +5348,62 @@
       ]
     },
     {
+      "id": "gcg-slime-rancher-Xbox",
+      "title": "Slime Rancher",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/2904",
+      "url": "https://getcheapgames.com/game/slime-rancher",
+      "price": 4.08,
+      "original_price": 19.99,
+      "discount": 80,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
+    },
+    {
+      "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-GOG",
+      "title": "The Elder Scrolls V: Skyrim Special Edition",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221367",
+      "url": "https://getcheapgames.com/game/the-elder-scrolls-v-skyrim-special-edition",
+      "price": 7.99,
+      "original_price": 39.99,
+      "discount": 80,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
+    },
+    {
       "id": "gcg-green-hell-Xbox",
       "title": "Green Hell",
       "platform": "Xbox",
@@ -5972,37 +5460,6 @@
       ]
     },
     {
-      "id": "gcg-slime-rancher-Xbox",
-      "title": "Slime Rancher",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/2904",
-      "url": "https://getcheapgames.com/game/slime-rancher",
-      "price": 4.24,
-      "original_price": 19.99,
-      "discount": 79,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、Indie、Simulation",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "模拟经营"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ]
-    },
-    {
       "id": "gcg-warhammer-40-000-space-marine-2-Xbox",
       "title": "Warhammer 40,000: Space Marine 2",
       "platform": "Xbox",
@@ -6041,7 +5498,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/78533",
       "url": "https://getcheapgames.com/game/cyberpunk-2077",
-      "price": 13.49,
+      "price": 13.12,
       "original_price": 59.99,
       "discount": 78,
       "currency": "EUR",
@@ -6089,37 +5546,6 @@
       ]
     },
     {
-      "id": "gcg-probably-stolen-cyberpunk-shopkeeper-sim-PC",
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/795402",
-      "url": "https://getcheapgames.com/game/probably-stolen-cyberpunk-shopkeeper-sim",
-      "price": 4.47,
-      "original_price": 19.99,
-      "discount": 78,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Indie、RPG、Simulation、Strategy",
-      "genres": [
-        "科幻",
-        "独立",
-        "角色扮演",
-        "模拟经营"
-      ],
-      "genre_raw": [
-        "Indie",
-        "RPG",
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
       "id": "gcg-resident-evil-4-Xbox",
       "title": "Resident Evil 4",
       "platform": "Xbox",
@@ -6156,7 +5582,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/2872",
       "url": "https://getcheapgames.com/game/silent-hill-f",
-      "price": 15.27,
+      "price": 15.28,
       "original_price": 69.99,
       "discount": 78,
       "currency": "EUR",
@@ -6183,7 +5609,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/3044",
       "url": "https://getcheapgames.com/game/street-fighter-6",
-      "price": 12.99,
+      "price": 13.0,
       "original_price": 59.99,
       "discount": 78,
       "currency": "EUR",
@@ -6211,7 +5637,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221500",
       "url": "https://getcheapgames.com/game/dune-awakening",
-      "price": 11.67,
+      "price": 11.6,
       "original_price": 49.99,
       "discount": 77,
       "currency": "EUR",
@@ -6257,92 +5683,6 @@
       "genre_raw": [
         "Simulation",
         "Strategy"
-      ]
-    },
-    {
-      "id": "gcg-mount-blade-ii-bannerlord-PC",
-      "title": "Mount & Blade II: Bannerlord",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221364",
-      "url": "https://getcheapgames.com/game/mount-blade-ii-bannerlord",
-      "price": 11.32,
-      "original_price": 49.99,
-      "discount": 77,
-      "currency": "EUR",
-      "end_at": "2026-12-17T17:00:00+00:00",
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
-      "genres": [
-        "动作",
-        "独立",
-        "角色扮演",
-        "模拟经营"
-      ],
-      "genre_raw": [
-        "Action",
-        "Indie",
-        "RPG",
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
-      "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-GOG",
-      "title": "The Elder Scrolls V: Skyrim Special Edition",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221367",
-      "url": "https://getcheapgames.com/game/the-elder-scrolls-v-skyrim-special-edition",
-      "price": 9.57,
-      "original_price": 39.99,
-      "discount": 76,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：RPG",
-      "genres": [
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-the-outlast-trials-Steam",
-      "title": "The Outlast Trials",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221452",
-      "url": "https://getcheapgames.com/game/the-outlast-trials",
-      "price": 9.66,
-      "original_price": 39.99,
-      "discount": 76,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action、Adventure、Indie",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Indie"
       ]
     },
     {
@@ -6397,6 +5737,56 @@
         "Action",
         "Adventure",
         "Indie"
+      ]
+    },
+    {
+      "id": "gcg-disco-elysium-the-final-cut-GOG",
+      "title": "Disco Elysium - The Final Cut",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/925",
+      "url": "https://getcheapgames.com/game/disco-elysium-the-final-cut",
+      "price": 9.49,
+      "original_price": 37.99,
+      "discount": 75,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：RPG",
+      "genres": [
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-ghostrunner-GOG",
+      "title": "Ghostrunner",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221573",
+      "url": "https://getcheapgames.com/game/ghostrunner",
+      "price": 7.49,
+      "original_price": 29.99,
+      "discount": 75,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
       ]
     },
     {
@@ -6622,33 +6012,6 @@
       ]
     },
     {
-      "id": "gcg-stellaris-Xbox",
-      "title": "Stellaris",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221397",
-      "url": "https://getcheapgames.com/game/stellaris",
-      "price": 10.04,
-      "original_price": 39.99,
-      "discount": 75,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Simulation、Strategy",
-      "genres": [
-        "模拟经营",
-        "策略"
-      ],
-      "genre_raw": [
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
       "id": "gcg-titanfall-2-PlayStation",
       "title": "Titanfall 2",
       "platform": "PlayStation",
@@ -6749,30 +6112,34 @@
       ]
     },
     {
-      "id": "gcg-it-takes-two-PC",
-      "title": "It Takes Two",
+      "id": "gcg-need-for-speed-heat-PC",
+      "title": "Need for Speed Heat",
       "platform": "PC",
       "platforms": [
         "PC"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221368",
-      "url": "https://getcheapgames.com/game/it-takes-two",
-      "price": 10.89,
-      "original_price": 39.99,
+      "image": "https://getcheapgames.com/media/products/covers/771425",
+      "url": "https://getcheapgames.com/game/need-for-speed-heat",
+      "price": 18.89,
+      "original_price": 69.99,
       "discount": 73,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure",
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure、Racing、Sports",
       "genres": [
         "动作",
-        "冒险"
+        "冒险",
+        "竞速",
+        "Sports"
       ],
       "genre_raw": [
         "Action",
-        "Adventure"
+        "Adventure",
+        "Racing",
+        "Sports"
       ]
     },
     {
@@ -6785,7 +6152,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/330",
       "url": "https://getcheapgames.com/game/barotrauma",
-      "price": 7.09,
+      "price": 7.11,
       "original_price": 24.99,
       "discount": 72,
       "currency": "EUR",
@@ -6807,80 +6174,28 @@
       ]
     },
     {
-      "id": "gcg-bioshock-infinite-Xbox",
-      "title": "BioShock Infinite",
-      "platform": "Xbox",
+      "id": "gcg-dead-by-daylight-Steam",
+      "title": "Dead by Daylight",
+      "platform": "Steam",
       "platforms": [
-        "Xbox"
+        "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/179",
-      "url": "https://getcheapgames.com/game/bioshock-infinite",
-      "price": 8.31,
-      "original_price": 29.99,
+      "image": "https://getcheapgames.com/media/products/covers/221327",
+      "url": "https://getcheapgames.com/game/dead-by-daylight",
+      "price": 5.61,
+      "original_price": 19.99,
       "discount": 72,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Key4Games",
+      "source": "getcheapgames · G2A",
       "description": "类型：Action",
       "genres": [
         "动作"
       ],
       "genre_raw": [
         "Action"
-      ]
-    },
-    {
-      "id": "gcg-disco-elysium-the-final-cut-GOG",
-      "title": "Disco Elysium - The Final Cut",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/925",
-      "url": "https://getcheapgames.com/game/disco-elysium-the-final-cut",
-      "price": 9.12,
-      "original_price": 32.59,
-      "discount": 72,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：RPG",
-      "genres": [
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-astroneer-Xbox",
-      "title": "ASTRONEER",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221416",
-      "url": "https://getcheapgames.com/game/astroneer",
-      "price": 8.2,
-      "original_price": 27.99,
-      "discount": 71,
-      "currency": "EUR",
-      "end_at": "2026-12-17T18:00:00+00:00",
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Adventure、Indie",
-      "genres": [
-        "冒险",
-        "独立"
-      ],
-      "genre_raw": [
-        "Adventure",
-        "Indie"
       ]
     },
     {
@@ -6938,6 +6253,33 @@
       ]
     },
     {
+      "id": "gcg-it-takes-two-PC",
+      "title": "It Takes Two",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221368",
+      "url": "https://getcheapgames.com/game/it-takes-two",
+      "price": 11.43,
+      "original_price": 39.99,
+      "discount": 71,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Gamivo",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
       "id": "gcg-cyberpunk-2077-GOG",
       "title": "Cyberpunk 2077",
       "platform": "GOG",
@@ -6991,6 +6333,31 @@
       "genre_raw": [
         "RPG",
         "Open World"
+      ]
+    },
+    {
+      "id": "gcg-nba-2k27-Steam",
+      "title": "NBA 2K27",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/224388",
+      "url": "https://getcheapgames.com/game/nba-2k27",
+      "price": 24.14,
+      "original_price": 79.99,
+      "discount": 70,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · K4G",
+      "description": "类型：Sports",
+      "genres": [
+        "Sports"
+      ],
+      "genre_raw": [
+        "Sports"
       ]
     },
     {
@@ -7061,7 +6428,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221538",
       "url": "https://getcheapgames.com/game/sniper-elite-4",
-      "price": 18.45,
+      "price": 18.38,
       "original_price": 59.99,
       "discount": 69,
       "currency": "EUR",
@@ -7076,6 +6443,33 @@
       "genre_raw": [
         "Action",
         "Adventure"
+      ]
+    },
+    {
+      "id": "gcg-stellaris-Xbox",
+      "title": "Stellaris",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221397",
+      "url": "https://getcheapgames.com/game/stellaris",
+      "price": 12.39,
+      "original_price": 39.99,
+      "discount": 69,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Instant Gaming",
+      "description": "类型：Simulation、Strategy",
+      "genres": [
+        "模拟经营",
+        "策略"
+      ],
+      "genre_raw": [
+        "Simulation",
+        "Strategy"
       ]
     },
     {
@@ -7101,6 +6495,33 @@
       ],
       "genre_raw": [
         "RPG"
+      ]
+    },
+    {
+      "id": "gcg-astroneer-Xbox",
+      "title": "ASTRONEER",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221416",
+      "url": "https://getcheapgames.com/game/astroneer",
+      "price": 9.0,
+      "original_price": 27.99,
+      "discount": 68,
+      "currency": "EUR",
+      "end_at": "2026-12-17T18:00:00+00:00",
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Adventure、Indie",
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Indie"
       ]
     },
     {
@@ -7130,31 +6551,6 @@
         "Action",
         "Adventure",
         "Racing"
-      ]
-    },
-    {
-      "id": "gcg-nba-2k27-Steam",
-      "title": "NBA 2K27",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/224388",
-      "url": "https://getcheapgames.com/game/nba-2k27",
-      "price": 25.35,
-      "original_price": 79.99,
-      "discount": 68,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Sports",
-      "genres": [
-        "Sports"
-      ],
-      "genre_raw": [
-        "Sports"
       ]
     },
     {
@@ -7243,42 +6639,17 @@
       ]
     },
     {
-      "id": "gcg-dead-by-daylight-Steam",
-      "title": "Dead by Daylight",
+      "id": "gcg-dark-souls-remastered-Steam",
+      "title": "Dark Souls Remastered",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221327",
-      "url": "https://getcheapgames.com/game/dead-by-daylight",
-      "price": 6.5,
-      "original_price": 19.99,
-      "discount": 67,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-ghostrunner-GOG",
-      "title": "Ghostrunner",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221573",
-      "url": "https://getcheapgames.com/game/ghostrunner",
-      "price": 9.77,
-      "original_price": 29.99,
+      "image": "https://getcheapgames.com/media/products/covers/767",
+      "url": "https://getcheapgames.com/game/dark-souls-remastered",
+      "price": 13.0,
+      "original_price": 39.99,
       "discount": 67,
       "currency": "EUR",
       "end_at": null,
@@ -7320,6 +6691,35 @@
       ]
     },
     {
+      "id": "gcg-buckshot-roulette-Steam",
+      "title": "Buckshot Roulette",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221428",
+      "url": "https://getcheapgames.com/game/buckshot-roulette",
+      "price": 1.03,
+      "original_price": 2.99,
+      "discount": 66,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Indie、Simulation",
+      "genres": [
+        "动作",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ]
+    },
+    {
       "id": "gcg-nba-2k27-Switch",
       "title": "NBA 2K27",
       "platform": "Switch",
@@ -7345,42 +6745,17 @@
       ]
     },
     {
-      "id": "gcg-nba-2k27-PC",
-      "title": "NBA 2K27",
+      "id": "gcg-battlefield-6-PC",
+      "title": "Battlefield 6",
       "platform": "PC",
       "platforms": [
         "PC"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/224388",
-      "url": "https://getcheapgames.com/game/nba-2k27",
-      "price": 27.33,
-      "original_price": 79.99,
-      "discount": 66,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Sports",
-      "genres": [
-        "Sports"
-      ],
-      "genre_raw": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "gcg-dark-souls-remastered-Steam",
-      "title": "Dark Souls Remastered",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/767",
-      "url": "https://getcheapgames.com/game/dark-souls-remastered",
-      "price": 14.03,
-      "original_price": 39.99,
+      "image": "https://getcheapgames.com/media/products/covers/221352",
+      "url": "https://getcheapgames.com/game/battlefield-6",
+      "price": 24.72,
+      "original_price": 69.99,
       "discount": 65,
       "currency": "EUR",
       "end_at": null,
@@ -7424,31 +6799,6 @@
       ]
     },
     {
-      "id": "gcg-battlefield-6-PC",
-      "title": "Battlefield 6",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221352",
-      "url": "https://getcheapgames.com/game/battlefield-6",
-      "price": 25.08,
-      "original_price": 69.99,
-      "discount": 64,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
       "id": "gcg-dragon-s-dogma-2-Xbox",
       "title": "Dragon's Dogma 2",
       "platform": "Xbox",
@@ -7476,6 +6826,31 @@
       ]
     },
     {
+      "id": "gcg-bloons-td-6-Epic",
+      "title": "Bloons TD 6",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221346",
+      "url": "https://getcheapgames.com/game/bloons-td-6",
+      "price": 10.99,
+      "original_price": 29.99,
+      "discount": 63,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Epic Games Store",
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
+    },
+    {
       "id": "gcg-stardew-valley-Steam",
       "title": "Stardew Valley",
       "platform": "Steam",
@@ -7485,9 +6860,9 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221325",
       "url": "https://getcheapgames.com/game/stardew-valley",
-      "price": 5.46,
+      "price": 5.52,
       "original_price": 14.99,
-      "discount": 64,
+      "discount": 63,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
@@ -7502,38 +6877,6 @@
         "Indie",
         "RPG",
         "Simulation"
-      ]
-    },
-    {
-      "id": "gcg-star-wars-galactic-racer-Steam",
-      "title": "STAR WARS: Galactic Racer™",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/250748",
-      "url": "https://getcheapgames.com/game/star-wars-galactic-racer",
-      "price": 22.28,
-      "original_price": 59.99,
-      "discount": 63,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Difmark",
-      "description": "类型：Action、Adventure、Racing、Simulation、Sports",
-      "genres": [
-        "动作",
-        "冒险",
-        "竞速",
-        "模拟经营"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Racing",
-        "Simulation",
-        "Sports"
       ]
     },
     {
@@ -7593,31 +6936,6 @@
       ]
     },
     {
-      "id": "gcg-dark-souls-iii-PC",
-      "title": "DARK SOULS™ III",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/772",
-      "url": "https://getcheapgames.com/game/dark-souls-iii",
-      "price": 23.97,
-      "original_price": 59.99,
-      "discount": 60,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
       "id": "gcg-dead-by-daylight-Epic",
       "title": "Dead by Daylight",
       "platform": "Epic",
@@ -7640,37 +6958,6 @@
       ],
       "genre_raw": [
         "Action"
-      ]
-    },
-    {
-      "id": "gcg-dune-awakening-PC",
-      "title": "Dune: Awakening",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221500",
-      "url": "https://getcheapgames.com/game/dune-awakening",
-      "price": 20.21,
-      "original_price": 49.99,
-      "discount": 60,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Action、Adventure、Massively Multiplayer、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "Massively Multiplayer",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Massively Multiplayer",
-        "RPG"
       ]
     },
     {
@@ -7751,28 +7038,124 @@
       ]
     },
     {
-      "id": "gcg-dark-souls-remastered-PC",
-      "title": "Dark Souls Remastered",
-      "platform": "PC",
+      "id": "gcg-mount-blade-ii-bannerlord-GOG",
+      "title": "Mount & Blade II: Bannerlord",
+      "platform": "GOG",
       "platforms": [
-        "PC"
+        "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/767",
-      "url": "https://getcheapgames.com/game/dark-souls-remastered",
-      "price": 16.81,
+      "image": "https://getcheapgames.com/media/products/covers/221364",
+      "url": "https://getcheapgames.com/game/mount-blade-ii-bannerlord",
+      "price": 19.99,
+      "original_price": 49.99,
+      "discount": 60,
+      "currency": "EUR",
+      "end_at": "2026-12-17T17:00:00+00:00",
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "gcg-metro-exodus-Epic",
+      "title": "Metro Exodus",
+      "platform": "Epic",
+      "platforms": [
+        "Epic"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221418",
+      "url": "https://getcheapgames.com/game/metro-exodus",
+      "price": 17.49,
       "original_price": 39.99,
-      "discount": 58,
+      "discount": 56,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Key4Games",
+      "source": "getcheapgames · Eneba",
       "description": "类型：Action",
       "genres": [
         "动作"
       ],
       "genre_raw": [
         "Action"
+      ]
+    },
+    {
+      "id": "gcg-rust-Steam",
+      "title": "Rust",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221323",
+      "url": "https://getcheapgames.com/game/rust",
+      "price": 15.33,
+      "original_price": 33.99,
+      "discount": 55,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure、Indie、Massively Multiplayer、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "Massively Multiplayer"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-star-wars-galactic-racer-Steam",
+      "title": "STAR WARS: Galactic Racer™",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/250748",
+      "url": "https://getcheapgames.com/game/star-wars-galactic-racer",
+      "price": 28.89,
+      "original_price": 59.99,
+      "discount": 52,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、Racing、Simulation、Sports",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Simulation",
+        "Sports"
       ]
     },
     {
@@ -7792,56 +7175,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · HRK Game",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-doom-eternal-GOG",
-      "title": "DOOM Eternal",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221380",
-      "url": "https://getcheapgames.com/game/doom-eternal",
-      "price": 29.99,
-      "original_price": 59.99,
-      "discount": 50,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-doom-eternal-PlayStation",
-      "title": "DOOM Eternal",
-      "platform": "PlayStation",
-      "platforms": [
-        "PlayStation"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221380",
-      "url": "https://getcheapgames.com/game/doom-eternal",
-      "price": 29.99,
-      "original_price": 59.99,
-      "discount": 50,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · PlayStation Store",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -7876,30 +7209,30 @@
       ]
     },
     {
-      "id": "gcg-detroit-become-human-PlayStation",
-      "title": "Detroit: Become Human",
-      "platform": "PlayStation",
+      "id": "gcg-europa-universalis-iv-GOG",
+      "title": "Europa Universalis IV",
+      "platform": "GOG",
       "platforms": [
-        "PlayStation"
+        "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/889",
-      "url": "https://getcheapgames.com/game/detroit-become-human",
-      "price": 14.99,
-      "original_price": 29.99,
+      "image": "https://getcheapgames.com/media/products/covers/221445",
+      "url": "https://getcheapgames.com/game/europa-universalis-iv",
+      "price": 24.99,
+      "original_price": 49.99,
       "discount": 50,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · PlayStation Store",
-      "description": "类型：Action、Adventure",
+      "source": "getcheapgames · GOG",
+      "description": "类型：Simulation、Strategy",
       "genres": [
-        "动作",
-        "冒险"
+        "模拟经营",
+        "策略"
       ],
       "genre_raw": [
-        "Action",
-        "Adventure"
+        "Simulation",
+        "Strategy"
       ]
     },
     {
@@ -8107,30 +7440,34 @@
       ]
     },
     {
-      "id": "gcg-ea-sports-fc-26-Steam",
-      "title": "EA SPORTS FC 26",
-      "platform": "Steam",
+      "id": "gcg-terraria-GOG",
+      "title": "Terraria",
+      "platform": "GOG",
       "platforms": [
-        "Steam"
+        "GOG"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/78537",
-      "url": "https://getcheapgames.com/game/ea-sports-fc-26",
-      "price": 36.83,
-      "original_price": 69.99,
-      "discount": 47,
+      "image": "https://getcheapgames.com/media/products/covers/221322",
+      "url": "https://getcheapgames.com/game/terraria",
+      "price": 4.99,
+      "original_price": 9.99,
+      "discount": 50,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Sports、Simulation",
+      "source": "getcheapgames · GOG",
+      "description": "类型：Action、Adventure、Indie、RPG",
       "genres": [
-        "Sports",
-        "模拟经营"
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
       ],
       "genre_raw": [
-        "Sports",
-        "Simulation"
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG"
       ]
     },
     {
@@ -8161,32 +7498,57 @@
       ]
     },
     {
-      "id": "gcg-dayz-Steam",
-      "title": "DayZ",
+      "id": "gcg-far-cry-5-Steam",
+      "title": "Far Cry 5",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221342",
-      "url": "https://getcheapgames.com/game/dayz",
-      "price": 12.9,
-      "original_price": 23.99,
+      "image": "https://getcheapgames.com/media/products/covers/714022",
+      "url": "https://getcheapgames.com/game/far-cry-5",
+      "price": 32.07,
+      "original_price": 59.99,
+      "discount": 47,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "gcg-ea-sports-fc-26-Steam",
+      "title": "EA SPORTS FC 26",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/78537",
+      "url": "https://getcheapgames.com/game/ea-sports-fc-26",
+      "price": 38.01,
+      "original_price": 69.99,
       "discount": 46,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Adventure、Massively Multiplayer",
+      "source": "getcheapgames · G2A",
+      "description": "类型：Sports、Simulation",
       "genres": [
-        "动作",
-        "冒险",
-        "Massively Multiplayer"
+        "Sports",
+        "模拟经营"
       ],
       "genre_raw": [
-        "Action",
-        "Adventure",
-        "Massively Multiplayer"
+        "Sports",
+        "Simulation"
       ]
     },
     {
@@ -8214,6 +7576,39 @@
       "genre_raw": [
         "Sports",
         "Simulation"
+      ]
+    },
+    {
+      "id": "gcg-7-days-to-die-Steam",
+      "title": "7 Days to Die",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221357",
+      "url": "https://getcheapgames.com/game/7-days-to-die",
+      "price": 12.99,
+      "original_price": 22.99,
+      "discount": 43,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
       ]
     },
     {
@@ -8355,39 +7750,6 @@
       ]
     },
     {
-      "id": "gcg-7-days-to-die-Steam",
-      "title": "7 Days to Die",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221357",
-      "url": "https://getcheapgames.com/game/7-days-to-die",
-      "price": 13.78,
-      "original_price": 22.99,
-      "discount": 40,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、Indie、RPG、Simulation、Strategy",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG",
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
       "id": "gcg-kingdom-come-deliverance-PlayStation",
       "title": "Kingdom Come: Deliverance",
       "platform": "PlayStation",
@@ -8471,30 +7833,32 @@
       ]
     },
     {
-      "id": "gcg-far-cry-5-Steam",
-      "title": "Far Cry 5",
+      "id": "gcg-dayz-Steam",
+      "title": "DayZ",
       "platform": "Steam",
       "platforms": [
         "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/714022",
-      "url": "https://getcheapgames.com/game/far-cry-5",
-      "price": 38.08,
-      "original_price": 59.99,
+      "image": "https://getcheapgames.com/media/products/covers/221342",
+      "url": "https://getcheapgames.com/game/dayz",
+      "price": 15.19,
+      "original_price": 23.99,
       "discount": 37,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action、Adventure",
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure、Massively Multiplayer",
       "genres": [
         "动作",
-        "冒险"
+        "冒险",
+        "Massively Multiplayer"
       ],
       "genre_raw": [
         "Action",
-        "Adventure"
+        "Adventure",
+        "Massively Multiplayer"
       ]
     },
     {
@@ -8527,34 +7891,27 @@
       ]
     },
     {
-      "id": "gcg-mount-blade-ii-bannerlord-GOG",
-      "title": "Mount & Blade II: Bannerlord",
-      "platform": "GOG",
+      "id": "gcg-bloons-td-6-Xbox",
+      "title": "Bloons TD 6",
+      "platform": "Xbox",
       "platforms": [
-        "GOG"
+        "Xbox"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221364",
-      "url": "https://getcheapgames.com/game/mount-blade-ii-bannerlord",
-      "price": 32.76,
-      "original_price": 49.99,
+      "image": "https://getcheapgames.com/media/products/covers/221346",
+      "url": "https://getcheapgames.com/game/bloons-td-6",
+      "price": 19.89,
+      "original_price": 29.99,
       "discount": 34,
       "currency": "EUR",
-      "end_at": "2026-12-17T17:00:00+00:00",
+      "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "description": "类型：Strategy",
       "genres": [
-        "动作",
-        "独立",
-        "角色扮演",
-        "模拟经营"
+        "策略"
       ],
       "genre_raw": [
-        "Action",
-        "Indie",
-        "RPG",
-        "Simulation",
         "Strategy"
       ]
     },
@@ -8591,37 +7948,6 @@
       ]
     },
     {
-      "id": "gcg-terraria-GOG",
-      "title": "Terraria",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221322",
-      "url": "https://getcheapgames.com/game/terraria",
-      "price": 6.61,
-      "original_price": 9.99,
-      "discount": 34,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Action、Adventure、Indie、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "Indie",
-        "RPG"
-      ]
-    },
-    {
       "id": "gcg-battlefield-v-PlayStation",
       "title": "Battlefield V",
       "platform": "PlayStation",
@@ -8644,35 +7970,6 @@
       ],
       "genre_raw": [
         "Action"
-      ]
-    },
-    {
-      "id": "gcg-middle-earth-shadow-of-war-GOG",
-      "title": "Middle-earth™: Shadow of War™",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221456",
-      "url": "https://getcheapgames.com/game/middle-earth-shadow-of-war",
-      "price": 39.99,
-      "original_price": 59.99,
-      "discount": 33,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
       ]
     },
     {
@@ -8730,6 +8027,53 @@
       ]
     },
     {
+      "id": "gcg-resident-evil-4-PC",
+      "title": "Resident Evil 4",
+      "platform": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/2630",
+      "url": "https://getcheapgames.com/game/resident-evil-4",
+      "price": 27.0,
+      "original_price": 39.99,
+      "discount": 32,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "steam-2288340",
+      "title": "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/3bd993fa9f94ebd60c1b05dd61a4315cde829830/capsule_616x353.jpg?t=1796699261",
+      "url": "https://store.steampowered.com/app/2288340/",
+      "price": 208.6,
+      "original_price": 298.0,
+      "discount": 30,
+      "currency": "CNY",
+      "end_at": "2026-12-17T18:00:00+00:00",
+      "start_at": null,
+      "source": "Steam 官方",
+      "description": "",
+      "genres": []
+    },
+    {
       "id": "gcg-red-dead-redemption-2-Steam",
       "title": "Red Dead Redemption 2",
       "platform": "Steam",
@@ -8739,7 +8083,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/78593",
       "url": "https://getcheapgames.com/game/red-dead-redemption-2",
-      "price": 43.13,
+      "price": 43.18,
       "original_price": 59.99,
       "discount": 28,
       "currency": "EUR",
@@ -8754,31 +8098,6 @@
       "genre_raw": [
         "Action",
         "Open World"
-      ]
-    },
-    {
-      "id": "gcg-battlefield-6-Steam",
-      "title": "Battlefield 6",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221352",
-      "url": "https://getcheapgames.com/game/battlefield-6",
-      "price": 51.33,
-      "original_price": 69.99,
-      "discount": 27,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
       ]
     },
     {
@@ -8957,6 +8276,31 @@
       ]
     },
     {
+      "id": "gcg-battlefield-6-Steam",
+      "title": "Battlefield 6",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221352",
+      "url": "https://getcheapgames.com/game/battlefield-6",
+      "price": 53.37,
+      "original_price": 69.99,
+      "discount": 24,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
+    },
+    {
       "id": "gcg-don-t-starve-together-Xbox",
       "title": "Don't Starve Together",
       "platform": "Xbox",
@@ -8990,35 +8334,34 @@
       ]
     },
     {
-      "id": "gcg-mount-blade-ii-bannerlord-Xbox",
-      "title": "Mount & Blade II: Bannerlord",
-      "platform": "Xbox",
+      "id": "gcg-people-playground-Steam",
+      "title": "People Playground",
+      "platform": "Steam",
       "platforms": [
-        "Xbox"
+        "Steam"
       ],
       "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221364",
-      "url": "https://getcheapgames.com/game/mount-blade-ii-bannerlord",
-      "price": 39.6,
-      "original_price": 49.99,
+      "image": "https://getcheapgames.com/media/products/covers/221351",
+      "url": "https://getcheapgames.com/game/people-playground",
+      "price": 6.48,
+      "original_price": 8.19,
       "discount": 21,
       "currency": "EUR",
-      "end_at": "2026-12-17T17:00:00+00:00",
+      "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Casual、Indie、Simulation",
       "genres": [
         "动作",
+        "休闲",
         "独立",
-        "角色扮演",
         "模拟经营"
       ],
       "genre_raw": [
         "Action",
+        "Casual",
         "Indie",
-        "RPG",
-        "Simulation",
-        "Strategy"
+        "Simulation"
       ]
     },
     {
@@ -9044,6 +8387,38 @@
         "策略"
       ],
       "genre_raw": [
+        "Simulation",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "gcg-mount-blade-ii-bannerlord-Xbox",
+      "title": "Mount & Blade II: Bannerlord",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221364",
+      "url": "https://getcheapgames.com/game/mount-blade-ii-bannerlord",
+      "price": 40.05,
+      "original_price": 49.99,
+      "discount": 20,
+      "currency": "EUR",
+      "end_at": "2026-12-17T17:00:00+00:00",
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Indie、RPG、Simulation、Strategy",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG",
         "Simulation",
         "Strategy"
       ]
@@ -9107,26 +8482,6 @@
       ]
     },
     {
-      "id": "steam-5589670",
-      "title": "Stuck On Me",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/52899160227988b47caa4b55594b29220958ca20/capsule_616x353.jpg?t=1796959331",
-      "url": "https://store.steampowered.com/app/5589670/",
-      "price": 15.2,
-      "original_price": 19.0,
-      "discount": 20,
-      "currency": "CNY",
-      "end_at": "2026-12-24T18:00:37+00:00",
-      "start_at": null,
-      "source": "Steam 官方",
-      "description": "",
-      "genres": []
-    },
-    {
       "id": "gcg-sid-meiers-civilization-vi-Epic",
       "title": "Sid Meier’s Civilization® VI",
       "platform": "Epic",
@@ -9136,7 +8491,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221355",
       "url": "https://getcheapgames.com/game/sid-meiers-civilization-vi",
-      "price": 49.15,
+      "price": 49.08,
       "original_price": 59.99,
       "discount": 18,
       "currency": "EUR",
@@ -9420,6 +8775,35 @@
       ]
     },
     {
+      "id": "gcg-buckshot-roulette-Xbox",
+      "title": "Buckshot Roulette",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221428",
+      "url": "https://getcheapgames.com/game/buckshot-roulette",
+      "price": 2.64,
+      "original_price": 2.99,
+      "discount": 12,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Indie、Simulation",
+      "genres": [
+        "动作",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "Simulation"
+      ]
+    },
+    {
       "id": "gcg-back-4-blood-PlayStation",
       "title": "Back 4 Blood",
       "platform": "PlayStation",
@@ -9473,6 +8857,64 @@
         "Indie",
         "RPG",
         "Simulation"
+      ]
+    },
+    {
+      "id": "gcg-warhammer-40-000-darktide-Xbox",
+      "title": "Warhammer 40,000: Darktide",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221432",
+      "url": "https://getcheapgames.com/game/warhammer-40-000-darktide",
+      "price": 36.23,
+      "original_price": 39.99,
+      "discount": 9,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ]
+    },
+    {
+      "id": "gcg-warhammer-vermintide-2-Xbox",
+      "title": "Warhammer: Vermintide 2",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221453",
+      "url": "https://getcheapgames.com/game/warhammer-vermintide-2",
+      "price": 25.45,
+      "original_price": 27.99,
+      "discount": 9,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Action、Indie、RPG",
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Indie",
+        "RPG"
       ]
     },
     {
@@ -9563,64 +9005,6 @@
       ]
     },
     {
-      "id": "gcg-warhammer-40-000-darktide-Xbox",
-      "title": "Warhammer 40,000: Darktide",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221432",
-      "url": "https://getcheapgames.com/game/warhammer-40-000-darktide",
-      "price": 37.19,
-      "original_price": 39.99,
-      "discount": 7,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action、Adventure、RPG",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ]
-    },
-    {
-      "id": "gcg-warhammer-vermintide-2-Xbox",
-      "title": "Warhammer: Vermintide 2",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221453",
-      "url": "https://getcheapgames.com/game/warhammer-vermintide-2",
-      "price": 25.93,
-      "original_price": 27.99,
-      "discount": 7,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · G2A",
-      "description": "类型：Action、Indie、RPG",
-      "genres": [
-        "动作",
-        "独立",
-        "角色扮演"
-      ],
-      "genre_raw": [
-        "Action",
-        "Indie",
-        "RPG"
-      ]
-    },
-    {
       "id": "gcg-darkest-dungeon-PlayStation",
       "title": "Darkest Dungeon",
       "platform": "PlayStation",
@@ -9659,7 +9043,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221357",
       "url": "https://getcheapgames.com/game/7-days-to-die",
-      "price": 27.37,
+      "price": 26.56,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
@@ -9705,6 +9089,35 @@
       ],
       "genre_raw": [
         "Strategy"
+      ]
+    },
+    {
+      "id": "gcg-assassin-s-creed-odyssey-PlayStation",
+      "title": "Assassin's Creed Odyssey",
+      "platform": "PlayStation",
+      "platforms": [
+        "PlayStation"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221387",
+      "url": "https://getcheapgames.com/game/assassin-s-creed-odyssey",
+      "price": 69.99,
+      "original_price": 0.0,
+      "discount": null,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · PlayStation Store",
+      "description": "类型：Action、Adventure、RPG",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "RPG"
       ]
     },
     {
@@ -9765,33 +9178,6 @@
         "Racing",
         "Simulation",
         "Sports"
-      ]
-    },
-    {
-      "id": "gcg-batman-arkham-knight-PlayStation",
-      "title": "Batman™: Arkham Knight",
-      "platform": "PlayStation",
-      "platforms": [
-        "PlayStation"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221424",
-      "url": "https://getcheapgames.com/game/batman-arkham-knight",
-      "price": 19.99,
-      "original_price": 0.0,
-      "discount": null,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · PlayStation Store",
-      "description": "类型：Action、Adventure",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "genre_raw": [
-        "Action",
-        "Adventure"
       ]
     },
     {
@@ -9953,6 +9339,31 @@
       ]
     },
     {
+      "id": "gcg-bloons-td-6-PlayStation",
+      "title": "Bloons TD 6",
+      "platform": "PlayStation",
+      "platforms": [
+        "PlayStation"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221346",
+      "url": "https://getcheapgames.com/game/bloons-td-6",
+      "price": 29.99,
+      "original_price": 0.0,
+      "discount": null,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · PlayStation Store",
+      "description": "类型：Strategy",
+      "genres": [
+        "策略"
+      ],
+      "genre_raw": [
+        "Strategy"
+      ]
+    },
+    {
       "id": "gcg-borderlands-3-PlayStation",
       "title": "Borderlands 3",
       "platform": "PlayStation",
@@ -9977,31 +9388,6 @@
       "genre_raw": [
         "Action",
         "RPG"
-      ]
-    },
-    {
-      "id": "gcg-call-of-juarez-gunslinger-Switch",
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "Switch",
-      "platforms": [
-        "Switch"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221848",
-      "url": "https://getcheapgames.com/game/call-of-juarez-gunslinger",
-      "price": 19.99,
-      "original_price": 0.0,
-      "discount": null,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Nintendo eShop",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
       ]
     },
     {
@@ -10122,7 +9508,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221509",
       "url": "https://getcheapgames.com/game/dead-space",
-      "price": 11.69,
+      "price": 11.53,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
@@ -10203,7 +9589,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221509",
       "url": "https://getcheapgames.com/game/dead-space",
-      "price": 7.61,
+      "price": 7.6,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
@@ -10390,7 +9776,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/797697",
       "url": "https://getcheapgames.com/game/exodus",
-      "price": 1.96,
+      "price": 1.86,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
@@ -10462,33 +9848,6 @@
       ]
     },
     {
-      "id": "gcg-frostpunk-Xbox",
-      "title": "Frostpunk",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/1367",
-      "url": "https://getcheapgames.com/game/frostpunk",
-      "price": 33.11,
-      "original_price": 0.0,
-      "discount": null,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Key4Games",
-      "description": "类型：Simulation、Strategy",
-      "genres": [
-        "模拟经营",
-        "策略"
-      ],
-      "genre_raw": [
-        "Simulation",
-        "Strategy"
-      ]
-    },
-    {
       "id": "gcg-ghostrunner-PlayStation",
       "title": "Ghostrunner",
       "platform": "PlayStation",
@@ -10540,6 +9899,37 @@
         "Action",
         "Adventure",
         "RPG"
+      ]
+    },
+    {
+      "id": "gcg-human-fall-flat-Switch",
+      "title": "Human Fall Flat",
+      "platform": "Switch",
+      "platforms": [
+        "Switch"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/1666",
+      "url": "https://getcheapgames.com/game/human-fall-flat",
+      "price": 19.99,
+      "original_price": 0.0,
+      "discount": null,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Nintendo eShop",
+      "description": "类型：Adventure、Casual、Indie、Simulation",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Simulation"
       ]
     },
     {
@@ -10773,13 +10163,13 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221516",
       "url": "https://getcheapgames.com/game/nba-2k20",
-      "price": 65.58,
+      "price": 65.73,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · HRK Game",
+      "source": "getcheapgames · Gamivo",
       "description": "类型：Simulation、Sports",
       "genres": [
         "模拟经营",
@@ -11255,7 +10645,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/78650",
       "url": "https://getcheapgames.com/game/the-witcher-3-wild-hunt",
-      "price": 12.67,
+      "price": 13.49,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",

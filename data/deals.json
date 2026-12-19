@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:23:50.933075+00:00",
+  "updated_at": "2026-12-19T02:55:05.306542+00:00",
   "item_count": 410,
   "sources": [
     {
@@ -26,12 +26,12 @@
     {
       "name": "getcheapgames 折扣",
       "status": "ok",
-      "count": 319
+      "count": 318
     },
     {
       "name": "getcheapgames 限免",
       "status": "ok",
-      "count": 3
+      "count": 5
     }
   ],
   "items": [
@@ -258,6 +258,33 @@
       "description": "Score GigaBash for free via Stove and claim your place as king among Titans! GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments.",
       "genres": [
         "多人"
+      ]
+    },
+    {
+      "id": "gcg-giveaway-hitman-woa-the-undying-pack",
+      "title": "HITMAN WOA - The Undying Pack",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "free",
+      "image": "https://getcheapgames.com/media/products/covers/233483",
+      "url": "https://getcheapgames.com/game/hitman-woa-the-undying-pack",
+      "price": 0.0,
+      "original_price": null,
+      "discount": 100,
+      "currency": "",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames",
+      "description": "类型：Action、Adventure",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure"
       ]
     },
     {
@@ -799,6 +826,31 @@
       ],
       "genre_raw": [
         "RPG"
+      ]
+    },
+    {
+      "id": "gcg-wolfenstein-ii-the-new-colossus-Xbox",
+      "title": "Wolfenstein II: The New Colossus",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221645",
+      "url": "https://getcheapgames.com/game/wolfenstein-ii-the-new-colossus",
+      "price": 1.34,
+      "original_price": 59.99,
+      "discount": 98,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
       ]
     },
     {
@@ -2774,7 +2826,7 @@
       "currency": "EUR",
       "end_at": null,
       "start_at": null,
-      "source": "getcheapgames · K4G",
+      "source": "getcheapgames · HRK Game",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -2827,31 +2879,6 @@
       "end_at": null,
       "start_at": null,
       "source": "getcheapgames · Kinguin",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-Steam",
-      "title": "Metro: Last Light Redux",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.24,
-      "original_price": 19.99,
-      "discount": 94,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · HRK Game",
       "description": "类型：Action",
       "genres": [
         "动作"
@@ -4065,56 +4092,6 @@
       ]
     },
     {
-      "id": "gcg-metro-last-light-redux-GOG",
-      "title": "Metro: Last Light Redux",
-      "platform": "GOG",
-      "platforms": [
-        "GOG"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.99,
-      "original_price": 19.99,
-      "discount": 90,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · GOG",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-Xbox",
-      "title": "Metro: Last Light Redux",
-      "platform": "Xbox",
-      "platforms": [
-        "Xbox"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
-      "price": 1.92,
-      "original_price": 19.99,
-      "discount": 90,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Eneba",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
       "id": "gcg-middle-earth-shadow-of-war-GOG",
       "title": "Middle-earth™: Shadow of War™",
       "platform": "GOG",
@@ -4957,6 +4934,31 @@
       ]
     },
     {
+      "id": "gcg-wolfenstein-ii-the-new-colossus-Steam",
+      "title": "Wolfenstein II: The New Colossus",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221645",
+      "url": "https://getcheapgames.com/game/wolfenstein-ii-the-new-colossus",
+      "price": 3.85,
+      "original_price": 29.99,
+      "discount": 87,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Kinguin",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
+      ]
+    },
+    {
       "id": "gcg-remnant-ii-Xbox",
       "title": "REMNANT II®",
       "platform": "Xbox",
@@ -5311,6 +5313,31 @@
       "genre_raw": [
         "Action",
         "Adventure"
+      ]
+    },
+    {
+      "id": "gcg-wolfenstein-ii-the-new-colossus-GOG",
+      "title": "Wolfenstein II: The New Colossus",
+      "platform": "GOG",
+      "platforms": [
+        "GOG"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221645",
+      "url": "https://getcheapgames.com/game/wolfenstein-ii-the-new-colossus",
+      "price": 4.49,
+      "original_price": 29.99,
+      "discount": 85,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · GOG",
+      "description": "类型：Action",
+      "genres": [
+        "动作"
+      ],
+      "genre_raw": [
+        "Action"
       ]
     },
     {
@@ -10194,31 +10221,6 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221443",
       "url": "https://getcheapgames.com/game/metro-2033-redux",
-      "price": 19.99,
-      "original_price": 0.0,
-      "discount": null,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · PlayStation Store",
-      "description": "类型：Action",
-      "genres": [
-        "动作"
-      ],
-      "genre_raw": [
-        "Action"
-      ]
-    },
-    {
-      "id": "gcg-metro-last-light-redux-PlayStation",
-      "title": "Metro: Last Light Redux",
-      "platform": "PlayStation",
-      "platforms": [
-        "PlayStation"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221488",
-      "url": "https://getcheapgames.com/game/metro-last-light-redux",
       "price": 19.99,
       "original_price": 0.0,
       "discount": null,

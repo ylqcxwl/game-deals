@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T20:39:48.163849+00:00",
-  "item_count": 412,
+  "updated_at": "2026-12-20T02:39:16.621145+00:00",
+  "item_count": 413,
   "sources": [
     {
       "name": "Epic 官方",
@@ -15,7 +15,7 @@
     {
       "name": "GamerPower",
       "status": "ok",
-      "count": 24
+      "count": 25
     },
     {
       "name": "CheapShark",
@@ -100,6 +100,28 @@
       "genres": [
         "动作",
         "独立"
+      ]
+    },
+    {
+      "id": "gp-3900",
+      "title": "Bebok Invasion",
+      "platform": "Xbox",
+      "platforms": [
+        "Xbox"
+      ],
+      "kind": "free",
+      "image": "https://www.gamerpower.com/offers/1/6b27162120ac1.jpg",
+      "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
+      "price": 0.0,
+      "original_price": 4.49,
+      "discount": 100,
+      "currency": "USD",
+      "end_at": null,
+      "start_at": "2026-12-19T18:55:28+00:00",
+      "source": "GamerPower",
+      "description": "The beboks are invading, and you're humanity's last hope. Bebok Invasion is free to keep on the Xbox store right now. Blast through 54 levels of this fast-paced retro shooter, wall-jumping and dashing past waves of mischievous aliens. Xbox Play Anywhere, so it works on PC and Xbox.",
+      "genres": [
+        "射击"
       ]
     },
     {
@@ -2632,7 +2654,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221388",
       "url": "https://getcheapgames.com/game/thehunter-call-of-the-wild",
-      "price": 1.43,
+      "price": 1.4,
       "original_price": 29.99,
       "discount": 95,
       "currency": "EUR",
@@ -3257,7 +3279,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/726252",
       "url": "https://getcheapgames.com/game/star-wars-jedi-fallen-order",
-      "price": 3.8,
+      "price": 3.77,
       "original_price": 49.99,
       "discount": 92,
       "currency": "EUR",
@@ -4520,6 +4542,37 @@
       ]
     },
     {
+      "id": "gcg-assetto-corsa-Steam",
+      "title": "Assetto Corsa",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/221398",
+      "url": "https://getcheapgames.com/game/assetto-corsa",
+      "price": 2.49,
+      "original_price": 19.99,
+      "discount": 88,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · Eneba",
+      "description": "类型：Indie、Racing、Simulation、Sports",
+      "genres": [
+        "独立",
+        "竞速",
+        "模拟经营",
+        "Sports"
+      ],
+      "genre_raw": [
+        "Indie",
+        "Racing",
+        "Simulation",
+        "Sports"
+      ]
+    },
+    {
       "id": "gcg-back-4-blood-Xbox",
       "title": "Back 4 Blood",
       "platform": "Xbox",
@@ -4654,37 +4707,6 @@
       ],
       "genre_raw": [
         "Adventure",
-        "Simulation",
-        "Sports"
-      ]
-    },
-    {
-      "id": "gcg-assetto-corsa-Steam",
-      "title": "Assetto Corsa",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://getcheapgames.com/media/products/covers/221398",
-      "url": "https://getcheapgames.com/game/assetto-corsa",
-      "price": 2.5,
-      "original_price": 19.99,
-      "discount": 87,
-      "currency": "EUR",
-      "end_at": null,
-      "start_at": null,
-      "source": "getcheapgames · Kinguin",
-      "description": "类型：Indie、Racing、Simulation、Sports",
-      "genres": [
-        "独立",
-        "竞速",
-        "模拟经营",
-        "Sports"
-      ],
-      "genre_raw": [
-        "Indie",
-        "Racing",
         "Simulation",
         "Sports"
       ]
@@ -6175,7 +6197,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/3044",
       "url": "https://getcheapgames.com/game/street-fighter-6",
-      "price": 13.43,
+      "price": 13.39,
       "original_price": 59.99,
       "discount": 78,
       "currency": "EUR",
@@ -6609,7 +6631,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/79937",
       "url": "https://getcheapgames.com/game/dying-light-the-beast",
-      "price": 15.46,
+      "price": 15.5,
       "original_price": 59.99,
       "discount": 74,
       "currency": "EUR",
@@ -6663,7 +6685,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/78650",
       "url": "https://getcheapgames.com/game/the-witcher-3-wild-hunt",
-      "price": 12.99,
+      "price": 12.95,
       "original_price": 49.99,
       "discount": 74,
       "currency": "EUR",
@@ -7033,7 +7055,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221342",
       "url": "https://getcheapgames.com/game/dayz",
-      "price": 14.47,
+      "price": 14.27,
       "original_price": 47.99,
       "discount": 70,
       "currency": "EUR",
@@ -8470,7 +8492,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/2599",
       "url": "https://getcheapgames.com/game/ready-or-not",
-      "price": 26.84,
+      "price": 26.85,
       "original_price": 49.99,
       "discount": 46,
       "currency": "EUR",
@@ -8742,26 +8764,6 @@
       ]
     },
     {
-      "id": "steam-2001120",
-      "title": "双影奇境",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5a3209f496e911ff2fa6dccd58c682c89632d09b/capsule_616x353.jpg?t=1763484567",
-      "url": "https://store.steampowered.com/app/2001120/",
-      "price": 118.8,
-      "original_price": 198.0,
-      "discount": 40,
-      "currency": "CNY",
-      "end_at": "2027-01-04T18:00:00+00:00",
-      "start_at": null,
-      "source": "Steam 官方",
-      "description": "",
-      "genres": []
-    },
-    {
       "id": "gcg-stardew-valley-Switch",
       "title": "Stardew Valley",
       "platform": "Switch",
@@ -8991,6 +8993,26 @@
         "Indie",
         "RPG"
       ]
+    },
+    {
+      "id": "steam-2358720",
+      "title": "黑神话：悟空",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/8d0f458f0a3cd290c210dd053ae913cd1c7127f0/capsule_616x353_schinese.jpg?t=1760601605",
+      "url": "https://store.steampowered.com/app/2358720/",
+      "price": 187.6,
+      "original_price": 268.0,
+      "discount": 30,
+      "currency": "CNY",
+      "end_at": "2027-01-04T18:00:00+00:00",
+      "start_at": null,
+      "source": "Steam 官方",
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-it-takes-two-Switch",
@@ -9469,7 +9491,7 @@
       "kind": "deal",
       "image": "https://getcheapgames.com/media/products/covers/221357",
       "url": "https://getcheapgames.com/game/7-days-to-die",
-      "price": 24.97,
+      "price": 24.96,
       "original_price": 0.0,
       "discount": null,
       "currency": "EUR",

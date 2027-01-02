@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T22:58:25.967764+00:00",
-  "item_count": 413,
+  "updated_at": "2027-01-02T03:54:19.790443+00:00",
+  "item_count": 409,
   "sources": [
     {
       "name": "Epic 官方",
@@ -15,7 +15,7 @@
     {
       "name": "GamerPower",
       "status": "ok",
-      "count": 30
+      "count": 25
     },
     {
       "name": "CheapShark",
@@ -260,28 +260,6 @@
       ]
     },
     {
-      "id": "gp-3913",
-      "title": "Hotdog Killer (Itch.io)",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "free",
-      "image": "https://www.gamerpower.com/offers/1/6b2e83d619786.jpg",
-      "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-      "price": 0.0,
-      "original_price": 3.5,
-      "discount": 100,
-      "currency": "USD",
-      "end_at": "2027-01-01T23:59:00+00:00",
-      "start_at": "2026-12-25T09:37:18+00:00",
-      "source": "GamerPower",
-      "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-      "genres": [
-        "独立"
-      ]
-    },
-    {
       "id": "gp-3914",
       "title": "Labyrinthine Dreams (Itch.io)",
       "platform": "PC",
@@ -325,50 +303,6 @@
       "genres": [
         "解谜",
         "独立"
-      ]
-    },
-    {
-      "id": "gp-3628",
-      "title": "Liminal Lane (itch.io)",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "free",
-      "image": "https://www.gamerpower.com/offers/1/69fe517a04b6a.jpg",
-      "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-      "price": 0.0,
-      "original_price": 1.99,
-      "discount": 100,
-      "currency": "USD",
-      "end_at": "2027-01-01T23:59:00+00:00",
-      "start_at": "2026-12-23T14:20:40+00:00",
-      "source": "GamerPower",
-      "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-      "genres": [
-        "模拟经营"
-      ]
-    },
-    {
-      "id": "gp-3771",
-      "title": "Liminal Space Holiday (Itch.io)",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "free",
-      "image": "https://www.gamerpower.com/offers/1/6aa2ad0a69420.jpg",
-      "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-      "price": 0.0,
-      "original_price": 3.0,
-      "discount": 100,
-      "currency": "USD",
-      "end_at": "2027-01-01T23:59:00+00:00",
-      "start_at": "2026-12-23T09:13:46+00:00",
-      "source": "GamerPower",
-      "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-      "genres": [
-        "冒险"
       ]
     },
     {
@@ -551,29 +485,6 @@
       ]
     },
     {
-      "id": "gp-3553",
-      "title": "Sleep Demon (Itchio)",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "free",
-      "image": "https://www.gamerpower.com/offers/1/69ca788f5d0d4.jpg",
-      "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-      "price": 0.0,
-      "original_price": 1.99,
-      "discount": 100,
-      "currency": "USD",
-      "end_at": "2027-01-01T23:59:00+00:00",
-      "start_at": "2026-07-01T20:24:19+00:00",
-      "source": "GamerPower",
-      "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-      "genres": [
-        "模拟经营",
-        "独立"
-      ]
-    },
-    {
       "id": "gcg-giveaway-the-holiday-express",
       "title": "The Holiday Express",
       "platform": "Steam",
@@ -593,26 +504,6 @@
       "description": "",
       "genres": [],
       "genre_raw": []
-    },
-    {
-      "id": "gp-3595",
-      "title": "The Lost Painter (itchio)",
-      "platform": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "kind": "free",
-      "image": "https://www.gamerpower.com/offers/1/69e7686e9561b.jpg",
-      "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-      "price": 0.0,
-      "original_price": 2.99,
-      "discount": 100,
-      "currency": "USD",
-      "end_at": "2027-01-01T23:59:00+00:00",
-      "start_at": "2026-12-23T08:07:10+00:00",
-      "source": "GamerPower",
-      "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-      "genres": []
     },
     {
       "id": "gp-3555",
@@ -6216,6 +6107,37 @@
       ]
     },
     {
+      "id": "gcg-sons-of-the-forest-Steam",
+      "title": "Sons Of The Forest",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://getcheapgames.com/media/products/covers/772354",
+      "url": "https://getcheapgames.com/game/sons-of-the-forest",
+      "price": 5.85,
+      "original_price": 28.99,
+      "discount": 80,
+      "currency": "EUR",
+      "end_at": null,
+      "start_at": null,
+      "source": "getcheapgames · G2A",
+      "description": "类型：Action、Adventure、Indie、Simulation",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "模拟经营"
+      ],
+      "genre_raw": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ]
+    },
+    {
       "id": "gcg-the-elder-scrolls-v-skyrim-special-edition-GOG",
       "title": "The Elder Scrolls V: Skyrim Special Edition",
       "platform": "GOG",
@@ -7154,31 +7076,6 @@
       ],
       "genre_raw": [
         "Sports"
-      ]
-    },
-    {
-      "id": "steam-1326470",
-      "title": "Sons Of The Forest",
-      "platform": "Steam",
-      "platforms": [
-        "Steam"
-      ],
-      "kind": "deal",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/capsule_616x353.jpg?t=1708624856",
-      "url": "https://store.steampowered.com/app/1326470/",
-      "price": 29.16,
-      "original_price": 108.0,
-      "discount": 73,
-      "currency": "CNY",
-      "end_at": "2027-01-04T18:00:00+00:00",
-      "start_at": null,
-      "source": "Steam 官方",
-      "description": "",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "模拟经营"
       ]
     },
     {
@@ -9724,6 +9621,26 @@
         "Adventure",
         "Indie"
       ]
+    },
+    {
+      "id": "steam-2358720",
+      "title": "黑神话：悟空",
+      "platform": "Steam",
+      "platforms": [
+        "Steam"
+      ],
+      "kind": "deal",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/8d0f458f0a3cd290c210dd053ae913cd1c7127f0/capsule_616x353_schinese.jpg?t=1760601605",
+      "url": "https://store.steampowered.com/app/2358720/",
+      "price": 187.6,
+      "original_price": 268.0,
+      "discount": 30,
+      "currency": "CNY",
+      "end_at": "2027-01-04T18:00:00+00:00",
+      "start_at": null,
+      "source": "Steam 官方",
+      "description": "",
+      "genres": []
     },
     {
       "id": "gcg-ea-sports-fc-24-Switch",
